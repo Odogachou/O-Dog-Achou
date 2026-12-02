@@ -3,7 +3,7 @@
    ===================================================== */
 
 /* 1) Link do grupo do WhatsApp (vale para todos os botões do site) */
-var GRUPO = "https://chat.whatsapp.com/EOrqNFT72tLHYjBCgcOIfu?s=cl&p=i&iam=2";
+var GRUPO = "https://chat.whatsapp.com/JaKWukusKKQLpF3wxwDy0z?s=cl&p=i&iam=2;
 
 /* 2) Ofertas. Para adicionar uma nova, copie um bloco { ... }, cole abaixo e troque os dados.
    cat   = categoria (cria o filtro sozinho)
@@ -14,21 +14,15 @@ var GRUPO = "https://chat.whatsapp.com/EOrqNFT72tLHYjBCgcOIfu?s=cl&p=i&iam=2";
    link  = link da oferta na loja. Deixe "" para levar ao grupo
    exemplo = true mostra a etiqueta "Exemplo". Use false nas ofertas reais */
 var OFERTAS = [
- {cat:"Eletrônicos",emoji:"🎧",nome:"Produto exemplo: fone de ouvido sem fio",loja:"Loja exemplo",de:200,por:150,desc:0,img:"",link:"",exemplo:true},
- {cat:"Casa",emoji:"🍳",nome:"Produto exemplo: fritadeira elétrica",loja:"Loja exemplo",de:400,por:300,desc:0,img:"",link:"",exemplo:true},
- {cat:"Moda",emoji:"👟",nome:"Produto exemplo: tênis esportivo",loja:"Loja exemplo",de:300,por:150,desc:0,img:"",link:"",exemplo:true},
- {cat:"Beleza",emoji:"💄",nome:"Produto exemplo: kit de cuidados com a pele",loja:"Loja exemplo",de:0,por:90,desc:0,img:"",link:"",exemplo:true},
- {cat:"Pet",emoji:"🦴",nome:"Produto exemplo: petisco para cães",loja:"Loja exemplo",de:50,por:40,desc:0,img:"",link:"",exemplo:true},
- {cat:"Mercado",emoji:"🛒",nome:"Produto exemplo: item de supermercado",loja:"Loja exemplo",de:0,por:0,desc:0,img:"",link:"",exemplo:true}
-];
+ {cat:"Natal",emoji:"🎄",nome:"Kit 10 Pendentes de Pelúcia Enfeite Árvore de Natal 16cm",loja:"Mercado Livre",de:84.90,por:49.24,desc:42,img:"",link:"https://meli.la/31coXh7",exemplo:false},,
+ {cat:"Casa",emoji:"👕",nome:"Kit 50 Cabides Reforçados",loja:"Mercado Livre",de:0,por:29.99,desc:0,img:"",link:"https://meli.la/2Rt2Knh",exemplo:false},
+ {cat:{cat:"Suplementos",emoji:"💪",nome:"Creatina Turbo 500g Refil Black Skull USA Sem Sabor",loja:"Mercado Livre",de:78.90,por:34.90,desc:56,img:"",link:"https://meli.la/2GSQNvw",exemplo:false},
+ 
 
 /* 3) Cupons. Para adicionar um novo, copie um bloco { ... } e troque os dados.
    validade = texto livre (ex.: "até 30/12") ou "" para não mostrar */
-var CUPONS = [
- {loja:"Loja exemplo",titulo:"10% OFF",regra:"Em compras selecionadas",codigo:"EXEMPLO10",validade:"",link:"",exemplo:true},
- {loja:"Loja exemplo",titulo:"R$ 20 OFF",regra:"Na primeira compra pelo app",codigo:"EXEMPLO20",validade:"",link:"",exemplo:true},
- {loja:"Loja exemplo",titulo:"Frete grátis",regra:"Em pedidos selecionados",codigo:"EXEMPLOFRETE",validade:"",link:"",exemplo:true}
-];
+var PROMOS DO DOG =
+   {cat:"Ofertas",emoji:"🛒",nome:"Ofertas no Mercado Livre — Confira aqui o que o Dog achou para você",loja:"Mercado Livre",de:0,por:0,desc:0,img:"",link:"https://mercadolivre.com/sec/2jxkxJC",exemplo:false},
 
 /* =====================================================
    FIM DA ÁREA DE EDIÇÃO
