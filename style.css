@@ -84,3 +84,5 @@ footer p a{font-weight:800}
 .fab{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:30;width:60px;height:60px;border-radius:50%;background:var(--g);border:3px solid var(--k);display:grid;place-items:center;box-shadow:3px 3px 0 var(--k)}
 .fab svg{width:32px;height:32px;fill:#fff}
 @media(prefers-reduced-motion:reduce){.strip div,.logo img{animation:none}html{scroll-behavior:auto}}
+.impacto-grupo{margin:0 0 10px;font-size:.9rem;font-weight:800;text-transform:uppercase;letter-spacing:.03em;color:var(--k);background:var(--y2);border:2px solid var(--k);border-radius:10px;padding:6px 12px;display:inline-block}
+
