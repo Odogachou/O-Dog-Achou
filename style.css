@@ -12,7 +12,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--k);outline-offset:3
 .final a:focus-visible,header a:focus-visible{outline-color:var(--y)}
 .btn svg{width:26px;height:26px;fill:#fff;flex:none}
 .btn.big{font-size:1.3rem;padding:20px 34px}
-header{position:sticky;top:0;z-index:20;background:var(--k);color:var(--y);padding-top:env(safe-area-inset-top,0px)}
+header{display:block!important;position:relative;top:auto;z-index:100;background:#000;color:#ffcc00;padding-top:env(safe-area-inset-top,0px);width:100%;min-height:60px}
 header .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
 .brand{font-family:'Bowlby One',sans-serif;font-size:1.15rem;text-decoration:none;display:flex;align-items:center;gap:10px;white-space:nowrap}
 .brand img{width:38px;height:38px;max-width:38px;max-height:38px;object-fit:contain;border-radius:50%;flex-shrink:0}
