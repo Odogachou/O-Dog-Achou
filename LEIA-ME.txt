@@ -1,0 +1,13 @@
+O DOG ACHOU - arquivos do site
+
+index.html      -> a página (estrutura e textos)
+style.css       -> o visual (cores, tamanhos, celular)
+dados.js        -> SEU PAINEL: link do WhatsApp, ofertas e cupons (edite aqui)
+script.js       -> o funcionamento (filtros, copiar cupom). Não precisa mexer
+assets/logo.jpg -> logotipo e mascote
+
+Para adicionar uma oferta ou cupom: abra o dados.js em um editor de texto,
+copie uma linha { ... }, cole logo abaixo e troque os dados.
+Depois, publique a pasta novamente.
+
+Para publicar na Vercel: envie o arquivo .zip (ou a pasta) em vercel.com/drop.
