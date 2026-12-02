@@ -4,7 +4,7 @@
 
 /* 1) Link do grupo do WhatsApp (vale para todos os botões do site) */
 
-var GRUPO = "https://chat.whatsapp.com/EOrqNFT72tLHYjBCgcOIfu?s=cl&p=i&iam=2";
+var GRUPO = "https://chat.whatsapp.com/JaKWukusKKQLpF3wxwDy0z?s=cl&p=i&iam=2";
 
 var OFERTAS = [
   {cat:"Natal",emoji:"🎄",nome:"Kit 10 Pendentes de Pelúcia Enfeite Árvore de Natal 16cm",loja:"Mercado Livre",de:84.90,por:49.24,desc:42,img:"",link:"https://meli.la/31coXh7",exemplo:false},
