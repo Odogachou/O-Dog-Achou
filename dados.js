@@ -1,4 +1,3 @@
-Aqui está o seu dados.js atualizado com todos os achados novos que você mandou (com os descontos calculados automaticamente), mantendo o Kit 4 Bermudas e o Mini Jesus na Shopee com o novo link [https://s.shopee.com.br/5fqradjrS6](https://s.shopee.com.br/5fqradjrS6):
 /* =====================================================
    ÁREA PARA EDITAR (não precisa mexer no resto do arquivo)
    ===================================================== */
@@ -9,7 +8,7 @@ var GRUPO = "https://chat.whatsapp.com/JaKWukusKKQLpF3wxwDy0z?s=cl&p=i&iam=2";
 
 var OFERTAS = [
   {
-    cat: "Natal & Casa",
+    cat: "Ofertas do Dia",
     emoji: "♨️",
     nome: "Grill e Sanduicheira Philco Maxx Clean 1000W",
     loja: "Mercado Livre",
@@ -21,7 +20,7 @@ var OFERTAS = [
     exemplo: false
   },
   {
-    cat: "Presentes",
+    cat: "Ofertas do Dia",
     emoji: "👟",
     nome: "Tênis Masculino Esportivo Olimpic Academia Caminhada (Resgate o cupom da loja)",
     loja: "Mercado Livre",
@@ -33,7 +32,7 @@ var OFERTAS = [
     exemplo: false
   },
   {
-    cat: "Natal & Casa",
+    cat: "Ofertas do Dia",
     emoji: "🪑",
     nome: "Cadeira Begônia Tela Mesh (no Pix)",
     loja: "Mercado Livre",
@@ -45,7 +44,7 @@ var OFERTAS = [
     exemplo: false
   },
   {
-    cat: "Presentes",
+    cat: "Ofertas do Dia",
     emoji: "🩳",
     nome: "Kit 4 Bermudas Shorts Tactel Sandrini com Elastano (P ao GG)",
     loja: "Mercado Livre",
@@ -57,7 +56,7 @@ var OFERTAS = [
     exemplo: false
   },
   {
-    cat: "Natal & Casa",
+    cat: "Ofertas do Dia",
     emoji: "☕",
     nome: "Cafeteira Três Automática Lov Vermelha",
     loja: "Mercado Livre",
@@ -69,7 +68,7 @@ var OFERTAS = [
     exemplo: false
   },
   {
-    cat: "Presentes",
+    cat: "Ofertas do Dia",
     emoji: "✝️",
     nome: "Mini Jesus no Balanço para Retrovisor de Carro",
     loja: "Shopee",
@@ -89,5 +88,3 @@ var CUPONS = [
 /* =====================================================
    FIM DA ÁREA DE EDIÇÃO
    ===================================================== */
-
-Agora é só substituir o conteúdo do seu dados.js no GitHub e fazer o commit — com o index.html e o dados.js atualizados, o seu site natalino já fica 100% no ar! Se quiser ajustar mais algum detalhe ou categoria, é só falar.
