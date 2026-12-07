@@ -5,6 +5,7 @@
 /* 1) Link do grupo do WhatsApp */
 
 var GRUPO = "https://chat.whatsapp.com/JaKWukusKKQLpF3wxwDy0z?s=cl&p=i&iam=2";
+var GRUPO_MULHERES = "https://chat.whatsapp.com/CR7AfxgluDg8rpZAFrWRdA?s=cl&p=i&iam=2";
 
 var OFERTAS = [
   {
@@ -12,9 +13,9 @@ var OFERTAS = [
     emoji: "⚽",
     nome: "Camisa Do Flamengo Branca Masculina Away",
     loja: "Shopee",
-    de: 0,
-    por: 0,
-    desc: 0,
+    de: 299.00,
+    por: 139.58,
+    desc: 53,
     img: "",
     link: "https://s.shopee.com.br/2LaSZICK5i",
     exemplo: false
@@ -57,18 +58,6 @@ var OFERTAS = [
   },
   {
     cat: "Ofertas do Dia",
-    emoji: "👟",
-    nome: "Tênis Masculino Esportivo Olimpic Academia Caminhada (Resgate o cupom da loja)",
-    loja: "Mercado Livre",
-    de: 0,
-    por: 98.00,
-    desc: 0,
-    img: "",
-    link: "https://meli.la/1DBGK7B",
-    exemplo: false
-  },
-  {
-    cat: "Ofertas do Dia",
     emoji: "🪑",
     nome: "Cadeira Begônia Tela Mesh (no Pix)",
     loja: "Mercado Livre",
@@ -97,6 +86,10 @@ var CUPONS = [
   {
     nome: "Cupons relâmpago do 12.12 e Natal saem primeiro no grupo",
     link: GRUPO
+  },
+  {
+    nome: "🎀 Grupo VIP para Elas 🙋‍♀️: looks de fim de ano, moda, beleza e achadinhos com desconto de verdade!",
+    link: GRUPO_MULHERES
   }
 ];
 
