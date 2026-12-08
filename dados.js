@@ -35,8 +35,8 @@ var OFERTAS = [
   },
   {
     cat: "Ofertas do Dia",
-    emoji: "🎁",
-    nome: "Kit com 10 unidades",
+    emoji: "🍽️",
+    nome: "Kit com 10 Petisqueiras",
     loja: "Shopee",
     de: 0,
     por: 19.98,
