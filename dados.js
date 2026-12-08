@@ -1,8 +1,9 @@
+
 /* =====================================================
    ÁREA PARA EDITAR (não precisa mexer no resto do arquivo)
    ===================================================== */
 
-/* 1) Link do grupo do WhatsApp */
+/* 1) Link dos grupos do WhatsApp */
 
 var GRUPO = "https://chat.whatsapp.com/JaKWukusKKQLpF3wxwDy0z?s=cl&p=i&iam=2";
 var GRUPO_MULHERES = "https://chat.whatsapp.com/CR7AfxgluDg8rpZAFrWRdA?s=cl&p=i&iam=2";
@@ -30,6 +31,18 @@ var OFERTAS = [
     desc: 33,
     img: "",
     link: "https://s.shopee.com.br/5fqradjrS6",
+    exemplo: false
+  },
+  {
+    cat: "Ofertas do Dia",
+    emoji: "🎁",
+    nome: "Kit com 10 unidades",
+    loja: "Shopee",
+    de: 0,
+    por: 19.98,
+    desc: 0,
+    img: "",
+    link: "https://s.shopee.com.br/5VXUx1RjGZ",
     exemplo: false
   },
   {
