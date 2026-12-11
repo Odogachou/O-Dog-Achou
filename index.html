@@ -4,321 +4,161 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>O DOG ACHOU | Cupons e Ofertas</title>
-
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
-
-    body {
-      background: #0a0a0a;
-      color: #fff;
-      font-family: Arial, Helvetica, sans-serif;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-    }
-
-    /* CONTAINER CENTRAL (ESTILO MOBILE/APP) */
-    .pagina {
-      width: 100%;
-      max-width: 540px;
-      background: #000;
-      min-height: 100vh;
-      box-shadow: 0 0 25px rgba(0, 0, 0, 0.8);
-    }
-
-    /* 1. FAIXA INTERATIVA NO TOPO */
-    .faixa-topo {
-      width: 100%;
-      overflow: hidden;
-      background: #000;
-      color: #ffcc00;
-      padding: 12px 0;
-      white-space: nowrap;
-      font-size: 15px;
-      font-weight: 900;
-      letter-spacing: 0.5px;
-      border-bottom: 2px solid #ffcc00;
-    }
-
-    .faixa-trilho {
-      display: flex;
-      width: max-content;
-      animation: deslizar 16s linear infinite;
-    }
-
-    .faixa-trilho span {
-      padding-right: 40px;
-    }
-
-    @keyframes deslizar {
-      from { transform: translateX(0); }
-      to { transform: translateX(-50%); }
-    }
-
-    /* 2. BANNER PRINCIPAL */
-    .cabecalho {
-      width: 100%;
-      background: #000;
-      line-height: 0;
-    }
-
-    .cabecalho img {
-      width: 100%;
-      height: auto;
-      display: block;
-    }
-
-    /* 3. ÁREA DOS CARDS */
-    .conteudo {
-      padding: 18px 16px 10px;
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
-    }
-
-    .card {
-      width: 100%;
-      border-radius: 16px;
-      padding: 18px 16px;
-      text-decoration: none;
-      transition: transform 0.2s ease, filter 0.2s ease;
-      display: block;
-    }
-
-    .card:hover {
-      transform: scale(1.015);
-      filter: brightness(1.05);
-    }
-
-    /* CARD 1: GRUPO PRINCIPAL (AMARELO CENTRALIZADO) */
-    .card-grupo-principal {
-      background: #ffcc00;
-      color: #111;
-      text-align: center;
-      border: 2px solid #ffcc00;
-    }
-
-    .card-grupo-principal h2 {
-      font-size: 16px;
-      font-weight: 900;
-      line-height: 1.3;
-      text-transform: uppercase;
-    }
-
-    .card-grupo-principal p {
-      font-size: 13px;
-      font-weight: 700;
-      margin-top: 8px;
-    }
-
-    /* CARD 2: GRUPO VIP FEMININO (ROSA COM LOGO À ESQUERDA) */
-    .card-feminino {
-      background: #ed3989;
-      color: #fff;
-      border: 2px solid #ed3989;
-      display: flex;
-      align-items: center;
-      gap: 14px;
-      padding: 14px;
-    }
-
-    .card-feminino img {
-      width: 82px;
-      height: 82px;
-      border-radius: 12px;
-      object-fit: cover;
-      background: #fff;
-      flex-shrink: 0;
-    }
-
-    .card-feminino-texto {
-      flex: 1;
-      text-align: left;
-    }
-
-    .card-feminino-texto h2 {
-      font-size: 16px;
-      font-weight: 900;
-      line-height: 1.25;
-      text-transform: uppercase;
-    }
-
-    .card-feminino-texto p {
-      font-size: 13px;
-      font-weight: 600;
-      margin-top: 6px;
-      line-height: 1.3;
-    }
-
-    /* CARDS 3 E 4: PROMOS DO DIA (CENTRALIZADOS) */
-    .card-promo {
-      text-align: center;
-      padding: 20px 16px;
-    }
-
-    .card-promo.amarelo {
-      background: #ffcc00;
-      color: #111;
-      border: 2px solid #ffcc00;
-    }
-
-    .card-promo.branco {
-      background: #ffffff;
-      color: #111;
-      border: 3px solid #ffcc00;
-    }
-
-    .card-promo h2 {
-      font-size: 17px;
-      font-weight: 900;
-      line-height: 1.3;
-      text-transform: uppercase;
-    }
-
-    .card-promo p {
-      font-size: 13px;
-      font-weight: 700;
-      margin-top: 6px;
-    }
-
-    /* 4. RODAPÉ */
-    footer {
-      text-align: center;
-      padding: 28px 16px 36px;
-      background: #000;
-    }
-
-    footer h3 {
-      color: #ffcc00;
-      font-size: 16px;
-      font-weight: 900;
-      letter-spacing: 0.4px;
-    }
-
-    footer p {
-      color: #fff;
-      font-size: 13px;
-      font-weight: 700;
-      margin-top: 8px;
-    }
-
-    @media (max-width: 380px) {
-      .card-feminino img {
-        width: 70px;
-        height: 70px;
-      }
-      .card-grupo-principal h2,
-      .card-feminino-texto h2,
-      .card-promo h2 {
-        font-size: 15px;
-      }
-    }
-  </style>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <div class="pagina">
+  <div class="app-shell">
 
-    <!-- 1. FAIXA INTERATIVA NO TOPO -->
-    <div class="faixa-topo">
+    <!-- FAIXA ANIMADA -->
+    <div class="faixa-topo" aria-hidden="true">
       <div class="faixa-trilho" id="faixa-trilho">
-        <span>🐶 PROMOÇÕES • CUPONS • OFERTAS • ACHADINHOS • PREÇO BAIXO 🛒</span>
-        <span>🐶 PROMOÇÕES • CUPONS • OFERTAS • ACHADINHOS • PREÇO BAIXO 🛒</span>
+        <span>🐶 PROMOÇÕES • CUPONS • OFERTAS • ACHADINHOS • PREÇO BAIXO • GRUPO VIP 🛒</span>
+        <span>🐶 PROMOÇÕES • CUPONS • OFERTAS • ACHADINHOS • PREÇO BAIXO • GRUPO VIP 🛒</span>
       </div>
     </div>
 
-    <!-- 2. BANNER PRINCIPAL -->
+    <!-- CABEÇALHO COM O BANNER DO DOG -->
     <header class="cabecalho">
-      <img id="banner-topo" src="Image.jpeg" alt="O DOG ACHOU">
+      <img
+        id="banner-topo"
+        src="image.jpeg"
+        alt="O DOG ACHOU"
+        onerror="this.style.display='none';"
+      >
     </header>
 
-    <!-- 3. CARTÕES -->
-    <main class="conteudo" id="area-cards">
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main class="conteudo">
 
-      <!-- GRUPO PRINCIPAL -->
-      <a id="link-grupo" class="card card-grupo-principal" href="https://chat.whatsapp.com/JaKWukusKKQLpF3wxwDy0z?s=cl&p=i&iam=2" target="_blank" rel="noopener noreferrer">
-        <h2 id="titulo-grupo">ENTRE NO GRUPO E APROVEITE AS PROMOÇÕES E CUPONS DE DESCONTO</h2>
-        <p id="sub-grupo">Ofertas, descontos e achadinhos todos os dias!</p>
+      <!-- GRUPO PRINCIPAL COM LUZ DE ALERTA -->
+      <a
+        id="link-grupo"
+        class="card card-grupo"
+        href="https://chat.whatsapp.com/JaKWukusKKQLpF3wxwDy0z?s=cl&p=i&iam=2"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <h2 id="titulo-grupo">ENTRE NO GRUPO DO DOG</h2>
+        <p id="sub-grupo">Cupons, ofertas relâmpago e achadinhos todos os dias!</p>
+        <span class="alerta-clique" id="alerta-grupo">
+          <span class="luz-led"></span>
+          CLIQUE AQUI
+        </span>
       </a>
 
       <!-- GRUPO VIP FEMININO -->
-      <a id="link-fem" class="card card-feminino" href="https://chat.whatsapp.com/CR7AfxgluDg8rpZAFrWRdA?s=cl&p=i&iam=2" target="_blank" rel="noopener noreferrer">
-        <img id="img-fem" src="IMG_2606.jpeg" alt="Grupo VIP Feminino">
+      <a
+        id="link-fem"
+        class="card card-feminino"
+        href="https://chat.whatsapp.com/CR7AfxgluDg8rpZAFrWRdA?s=cl&p=i&iam=2"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <img
+          id="img-fem"
+          src="IMG_2606.jpeg"
+          alt="Grupo VIP Feminino O DOG ACHOU"
+          onerror="this.style.display='none';"
+        >
         <div class="card-feminino-texto">
-          <h2 id="titulo-fem">GRUPO VIP FEMININO – ACHADINHOS</h2>
-          <p id="sub-fem">Moda, beleza, casa e muito mais para mulheres!</p>
+          <h2 id="titulo-fem">GRUPO VIP FEMININO – ACHADINHOS 🎀</h2>
+          <p id="sub-fem">Looks, beleza, casa e muito mais para mulheres!</p>
         </div>
+        <span class="seta-card">➜</span>
       </a>
 
-      <!-- CONTAINER ONDE ENTRAM AS PROMOS DO DIA -->
-      <div id="lista-ofertas" style="display: flex; flex-direction: column; gap: 14px;">
-        <a class="card card-promo amarelo" href="https://meli.la/2UGAFkh" target="_blank" rel="noopener noreferrer">
-          <h2>🛋️ PROMOS DO DIA – POLTRONA</h2>
-          <p>Confira a oferta!</p>
+      <!-- OFERTAS DO DIA -->
+      <div class="lista-ofertas" id="lista-ofertas">
+        <a class="card card-oferta amarelo" href="https://meli.la/2UGAFkh" target="_blank" rel="noopener noreferrer">
+          <div class="card-oferta-corpo">
+            <h2>🛋️ PROMOS DO DIA – POLTRONA</h2>
+            <p>Confira a oferta!</p>
+          </div>
+          <span class="seta-card">➜</span>
         </a>
 
-        <a class="card card-promo branco" href="https://meli.la/2RyrXRE" target="_blank" rel="noopener noreferrer">
-          <h2>🚗 PROMOS DO DIA – COMPRESSOR DE PNEU</h2>
-          <p>Confira a oferta!</p>
+        <a class="card card-oferta branco" href="https://meli.la/2RyrXRE" target="_blank" rel="noopener noreferrer">
+          <div class="card-oferta-corpo">
+            <h2>🚗 PROMOS DO DIA – COMPRESSOR DE PNEU</h2>
+            <p>Confira a oferta!</p>
+          </div>
+          <span class="seta-card">➜</span>
         </a>
       </div>
 
-    </main>
+      <!-- RODAPÉ -->
+      <footer class="rodape">
+        <h3>ENTRE EM NOSSOS GRUPOS!</h3>
+        <p>O Dog acha e você economiza! 🐶</p>
+      </footer>
 
-    <!-- 4. RODAPÉ -->
-    <footer>
-      <h3>ENTRE EM NOSSOS GRUPOS!</h3>
-      <p>O Dog acha e você economiza! 🐶</p>
-    </footer>
+    </main>
 
   </div>
 
-  <!-- INTEGRAÇÃO COM O DADOS.JS -->
   <script src="dados.js"></script>
   <script>
-    if (typeof DADOS_SITE !== "undefined") {
-      // Atualiza faixa
-      if (DADOS_SITE.faixaTopo) {
+    // Efeito visual de onda ao tocar/clicar em qualquer card
+    document.addEventListener("pointerdown", (evento) => {
+      const card = evento.target.closest(".card");
+      if (!card) return;
+
+      const rect = card.getBoundingClientRect();
+      const tamanho = Math.max(rect.width, rect.height);
+      const onda = document.createElement("span");
+      onda.className = "ripple-onda";
+      onda.style.width = `${tamanho}px`;
+      onda.style.height = `${tamanho}px`;
+      onda.style.left = `${evento.clientX - rect.left - tamanho / 2}px`;
+      onda.style.top = `${evento.clientY - rect.top - tamanho / 2}px`;
+
+      card.appendChild(onda);
+      setTimeout(() => onda.remove(), 600);
+    });
+
+    // Aplica dados do dados.js se disponível
+    if (typeof CONFIG_DOG !== "undefined") {
+      if (CONFIG_DOG.faixaAnimada) {
         document.getElementById("faixa-trilho").innerHTML =
-          `<span>${DADOS_SITE.faixaTopo}</span><span>${DADOS_SITE.faixaTopo}</span>`;
+          `<span>${CONFIG_DOG.faixaAnimada}</span><span>${CONFIG_DOG.faixaAnimada}</span>`;
       }
 
-      // Atualiza banner
-      if (DADOS_SITE.bannerTopo) {
-        document.getElementById("banner-topo").src = DADOS_SITE.bannerTopo;
+      if (CONFIG_DOG.bannerTopo) {
+        document.getElementById("banner-topo").src = CONFIG_DOG.bannerTopo;
       }
 
-      // Atualiza Grupo Principal
-      if (DADOS_SITE.grupoPrincipal) {
-        const g = DADOS_SITE.grupoPrincipal;
-        document.getElementById("link-grupo").href = g.link;
-        document.getElementById("titulo-grupo").textContent = g.titulo;
-        document.getElementById("sub-grupo").textContent = g.subtitulo;
+      if (CONFIG_DOG.grupoPrincipal) {
+        const g = CONFIG_DOG.grupoPrincipal;
+        if (g.link) document.getElementById("link-grupo").href = g.link;
+        if (g.titulo) document.getElementById("titulo-grupo").textContent = g.titulo;
+        if (g.subtitulo) document.getElementById("sub-grupo").textContent = g.subtitulo;
+        if (g.alerta) {
+          document.getElementById("alerta-grupo").innerHTML =
+            `<span class="luz-led"></span>${g.alerta}`;
+        }
       }
 
-      // Atualiza Grupo Feminino
-      if (DADOS_SITE.grupoFeminino) {
-        const f = DADOS_SITE.grupoFeminino;
-        document.getElementById("link-fem").href = f.link;
-        document.getElementById("img-fem").src = f.imagem;
-        document.getElementById("titulo-fem").textContent = f.titulo;
-        document.getElementById("sub-fem").textContent = f.subtitulo;
+      if (CONFIG_DOG.grupoFeminino) {
+        const f = CONFIG_DOG.grupoFeminino;
+        if (f.link) document.getElementById("link-fem").href = f.link;
+        if (f.imagem) document.getElementById("img-fem").src = f.imagem;
+        if (f.titulo) document.getElementById("titulo-fem").textContent = f.titulo;
+        if (f.subtitulo) document.getElementById("sub-fem").textContent = f.subtitulo;
       }
+    }
 
-      // Renderiza as ofertas dinamicamente a partir do dados.js
-      if (Array.isArray(DADOS_SITE.ofertas)) {
-        const containerOfertas = document.getElementById("lista-ofertas");
-        containerOfertas.innerHTML = DADOS_SITE.ofertas.map(item => `
-          <a class="card card-promo ${item.estilo || 'amarelo'}" href="${item.link}" target="_blank" rel="noopener noreferrer">
-            <h2>${item.icone ? item.icone + ' ' : ''}${item.titulo}</h2>
-            <p>${item.subtitulo}</p>
-          </a>
-        `).join("");
-      }
+    if (typeof OFERTAS !== "undefined" && Array.isArray(OFERTAS) && OFERTAS.length > 0) {
+      const lista = document.getElementById("lista-ofertas");
+      lista.innerHTML = OFERTAS.map((item) => `
+        <a class="card card-oferta ${item.destaque === "branco" ? "branco" : "amarelo"}" href="${item.link}" target="_blank" rel="noopener noreferrer">
+          <div class="card-oferta-corpo">
+            <h2>${item.icone ? item.icone + " " : ""}${item.titulo}</h2>
+            <p>${item.subtitulo || "Confira a oferta!"}</p>
+          </div>
+          <span class="seta-card">➜</span>
+        </a>
+      `).join("");
     }
   </script>
 
