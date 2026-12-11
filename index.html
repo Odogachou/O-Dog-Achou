@@ -1,10 +1,8 @@
-
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
   <title>O DOG ACHOU | Cupons e Ofertas</title>
 
   <style>
@@ -15,16 +13,57 @@
     }
 
     body {
-      background: #101010;
+      background: #0a0a0a;
       color: #fff;
       font-family: Arial, Helvetica, sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
     }
 
-    /* CABEÇALHO */
+    /* CONTAINER CENTRAL (ESTILO MOBILE/APP) */
+    .pagina {
+      width: 100%;
+      max-width: 540px;
+      background: #000;
+      min-height: 100vh;
+      box-shadow: 0 0 25px rgba(0, 0, 0, 0.8);
+    }
+
+    /* 1. FAIXA INTERATIVA NO TOPO */
+    .faixa-topo {
+      width: 100%;
+      overflow: hidden;
+      background: #000;
+      color: #ffcc00;
+      padding: 12px 0;
+      white-space: nowrap;
+      font-size: 15px;
+      font-weight: 900;
+      letter-spacing: 0.5px;
+      border-bottom: 2px solid #ffcc00;
+    }
+
+    .faixa-trilho {
+      display: flex;
+      width: max-content;
+      animation: deslizar 16s linear infinite;
+    }
+
+    .faixa-trilho span {
+      padding-right: 40px;
+    }
+
+    @keyframes deslizar {
+      from { transform: translateX(0); }
+      to { transform: translateX(-50%); }
+    }
+
+    /* 2. BANNER PRINCIPAL */
     .cabecalho {
       width: 100%;
       background: #000;
-      overflow: hidden;
+      line-height: 0;
     }
 
     .cabecalho img {
@@ -33,294 +72,255 @@
       display: block;
     }
 
-    /* FAIXA ANIMADA */
-    .faixa-msg {
-      width: 100%;
-      overflow: hidden;
-      background: #000;
-      color: #ffcc00;
-      padding: 13px 0;
-      white-space: nowrap;
-      font-size: 17px;
-      font-weight: 900;
-      border-top: 2px solid #ffcc00;
-      border-bottom: 2px solid #ffcc00;
-    }
-
-    .faixa-msg-trilho {
-      display: flex;
-      width: max-content;
-      animation: passar-faixa 18s linear infinite;
-    }
-
-    .faixa-msg-trilho span {
-      padding-right: 35px;
-    }
-
-    @keyframes passar-faixa {
-      from {
-        transform: translateX(0);
-      }
-      to {
-        transform: translateX(-50%);
-      }
-    }
-
-    /* CONTEÚDO */
+    /* 3. ÁREA DOS CARDS */
     .conteudo {
-      width: 100%;
-      max-width: 650px;
-      margin: 30px auto;
-      padding: 0 16px;
+      padding: 18px 16px 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
     }
 
-    .titulo {
-      text-align: center;
-      color: #ffcc00;
-      font-size: 23px;
-      font-weight: 900;
-      margin-bottom: 24px;
-    }
-
-    /* RETÂNGULOS */
     .card {
       width: 100%;
-      min-height: 115px;
-      display: flex;
-      align-items: center;
-      gap: 16px;
-      padding: 15px;
-      margin-bottom: 8px;
-      border-radius: 14px;
-      background: #ffcc00;
-      color: #111;
+      border-radius: 16px;
+      padding: 18px 16px;
       text-decoration: none;
-      border: 2px solid #ffcc00;
-      transition: transform .2s, background .2s;
+      transition: transform 0.2s ease, filter 0.2s ease;
+      display: block;
     }
 
     .card:hover {
       transform: scale(1.015);
-      background: #ffe477;
+      filter: brightness(1.05);
     }
 
-    .card img {
-      width: 88px;
-      height: 88px;
-      object-fit: contain;
-      flex-shrink: 0;
-      border-radius: 10px;
+    /* CARD 1: GRUPO PRINCIPAL (AMARELO CENTRALIZADO) */
+    .card-grupo-principal {
+      background: #ffcc00;
+      color: #111;
+      text-align: center;
+      border: 2px solid #ffcc00;
+    }
+
+    .card-grupo-principal h2 {
+      font-size: 16px;
+      font-weight: 900;
+      line-height: 1.3;
+      text-transform: uppercase;
+    }
+
+    .card-grupo-principal p {
+      font-size: 13px;
+      font-weight: 700;
+      margin-top: 8px;
+    }
+
+    /* CARD 2: GRUPO VIP FEMININO (ROSA COM LOGO À ESQUERDA) */
+    .card-feminino {
+      background: #ed3989;
+      color: #fff;
+      border: 2px solid #ed3989;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 14px;
+    }
+
+    .card-feminino img {
+      width: 82px;
+      height: 82px;
+      border-radius: 12px;
+      object-fit: cover;
       background: #fff;
-      padding: 4px;
+      flex-shrink: 0;
     }
 
-    .card-texto {
+    .card-feminino-texto {
       flex: 1;
       text-align: left;
     }
 
-    .card-texto h2 {
-      font-size: 18px;
+    .card-feminino-texto h2 {
+      font-size: 16px;
       font-weight: 900;
       line-height: 1.25;
+      text-transform: uppercase;
     }
 
-    .card-texto p {
+    .card-feminino-texto p {
+      font-size: 13px;
+      font-weight: 600;
+      margin-top: 6px;
+      line-height: 1.3;
+    }
+
+    /* CARDS 3 E 4: PROMOS DO DIA (CENTRALIZADOS) */
+    .card-promo {
+      text-align: center;
+      padding: 20px 16px;
+    }
+
+    .card-promo.amarelo {
+      background: #ffcc00;
+      color: #111;
+      border: 2px solid #ffcc00;
+    }
+
+    .card-promo.branco {
+      background: #ffffff;
+      color: #111;
+      border: 3px solid #ffcc00;
+    }
+
+    .card-promo h2 {
+      font-size: 17px;
+      font-weight: 900;
+      line-height: 1.3;
+      text-transform: uppercase;
+    }
+
+    .card-promo p {
       font-size: 13px;
       font-weight: 700;
-      margin-top: 7px;
+      margin-top: 6px;
     }
 
-    .seta {
-      font-size: 25px;
-      font-weight: 900;
-      flex-shrink: 0;
-    }
-
-    /* GRUPO FEMININO */
-    .feminino {
-      background: #ed3989;
-      border-color: #ed3989;
-      color: #fff;
-    }
-
-    .feminino:hover {
-      background: #ff69a9;
-    }
-
-    /* OFERTAS */
-    .oferta {
-      min-height: 95px;
-    }
-
-    .oferta-icone {
-      width: 75px;
-      height: 75px;
-      flex-shrink: 0;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 42px;
-      background: #111;
-      border-radius: 12px;
-    }
-
-    /* AVISO */
-    .aviso {
-      text-align: center;
-      color: #ffcc00;
-      font-size: 11px;
-      font-weight: 900;
-      letter-spacing: .3px;
-      margin: 0 0 20px;
-      padding: 5px;
-    }
-
-    /* RODAPÉ */
+    /* 4. RODAPÉ */
     footer {
       text-align: center;
-      padding: 25px 15px 35px;
+      padding: 28px 16px 36px;
       background: #000;
-      border-top: 2px solid #ffcc00;
     }
 
     footer h3 {
       color: #ffcc00;
-      font-size: 19px;
+      font-size: 16px;
       font-weight: 900;
+      letter-spacing: 0.4px;
     }
 
     footer p {
       color: #fff;
       font-size: 13px;
-      margin-top: 9px;
+      font-weight: 700;
+      margin-top: 8px;
     }
 
     @media (max-width: 380px) {
-      .card img {
-        width: 72px;
-        height: 72px;
+      .card-feminino img {
+        width: 70px;
+        height: 70px;
       }
-
-      .card-texto h2 {
+      .card-grupo-principal h2,
+      .card-feminino-texto h2,
+      .card-promo h2 {
         font-size: 15px;
-      }
-
-      .card-texto p {
-        font-size: 12px;
-      }
-
-      .oferta-icone {
-        width: 65px;
-        height: 65px;
-        font-size: 34px;
       }
     }
   </style>
 </head>
-
 <body>
 
-  <!-- CAPA DO SITE -->
-  <header class="cabecalho">
-    <img src="image.jpeg" alt="O DOG ACHOU - Capa">
-  </header>
+  <div class="pagina">
 
-  <!-- FAIXA ANIMADA -->
-  <div class="faixa-msg">
-    <div class="faixa-msg-trilho">
-      <span>🐶 PROMOÇÕES • CUPONS • OFERTAS • PREÇO BAIXO • ACHADINHOS 🛒</span>
-      <span>🐶 PROMOÇÕES • CUPONS • OFERTAS • PREÇO BAIXO • ACHADINHOS 🛒</span>
+    <!-- 1. FAIXA INTERATIVA NO TOPO -->
+    <div class="faixa-topo">
+      <div class="faixa-trilho" id="faixa-trilho">
+        <span>🐶 PROMOÇÕES • CUPONS • OFERTAS • ACHADINHOS • PREÇO BAIXO 🛒</span>
+        <span>🐶 PROMOÇÕES • CUPONS • OFERTAS • ACHADINHOS • PREÇO BAIXO 🛒</span>
+      </div>
     </div>
+
+    <!-- 2. BANNER PRINCIPAL -->
+    <header class="cabecalho">
+      <img id="banner-topo" src="Image.jpeg" alt="O DOG ACHOU">
+    </header>
+
+    <!-- 3. CARTÕES -->
+    <main class="conteudo" id="area-cards">
+
+      <!-- GRUPO PRINCIPAL -->
+      <a id="link-grupo" class="card card-grupo-principal" href="https://chat.whatsapp.com/JaKWukusKKQLpF3wxwDy0z?s=cl&p=i&iam=2" target="_blank" rel="noopener noreferrer">
+        <h2 id="titulo-grupo">ENTRE NO GRUPO E APROVEITE AS PROMOÇÕES E CUPONS DE DESCONTO</h2>
+        <p id="sub-grupo">Ofertas, descontos e achadinhos todos os dias!</p>
+      </a>
+
+      <!-- GRUPO VIP FEMININO -->
+      <a id="link-fem" class="card card-feminino" href="https://chat.whatsapp.com/CR7AfxgluDg8rpZAFrWRdA?s=cl&p=i&iam=2" target="_blank" rel="noopener noreferrer">
+        <img id="img-fem" src="IMG_2606.jpeg" alt="Grupo VIP Feminino">
+        <div class="card-feminino-texto">
+          <h2 id="titulo-fem">GRUPO VIP FEMININO – ACHADINHOS</h2>
+          <p id="sub-fem">Moda, beleza, casa e muito mais para mulheres!</p>
+        </div>
+      </a>
+
+      <!-- CONTAINER ONDE ENTRAM AS PROMOS DO DIA -->
+      <div id="lista-ofertas" style="display: flex; flex-direction: column; gap: 14px;">
+        <a class="card card-promo amarelo" href="https://meli.la/2UGAFkh" target="_blank" rel="noopener noreferrer">
+          <h2>🛋️ PROMOS DO DIA – POLTRONA</h2>
+          <p>Confira a oferta!</p>
+        </a>
+
+        <a class="card card-promo branco" href="https://meli.la/2RyrXRE" target="_blank" rel="noopener noreferrer">
+          <h2>🚗 PROMOS DO DIA – COMPRESSOR DE PNEU</h2>
+          <p>Confira a oferta!</p>
+        </a>
+      </div>
+
+    </main>
+
+    <!-- 4. RODAPÉ -->
+    <footer>
+      <h3>ENTRE EM NOSSOS GRUPOS!</h3>
+      <p>O Dog acha e você economiza! 🐶</p>
+    </footer>
+
   </div>
 
-  <main class="conteudo">
+  <!-- INTEGRAÇÃO COM O DADOS.JS -->
+  <script src="dados.js"></script>
+  <script>
+    if (typeof DADOS_SITE !== "undefined") {
+      // Atualiza faixa
+      if (DADOS_SITE.faixaTopo) {
+        document.getElementById("faixa-trilho").innerHTML =
+          `<span>${DADOS_SITE.faixaTopo}</span><span>${DADOS_SITE.faixaTopo}</span>`;
+      }
 
-    <h1 class="titulo">ESCOLHA SEU DESTINO E ECONOMIZE! 👇</h1>
+      // Atualiza banner
+      if (DADOS_SITE.bannerTopo) {
+        document.getElementById("banner-topo").src = DADOS_SITE.bannerTopo;
+      }
 
-    <!-- 1 - GRUPO PRINCIPAL -->
-    <a
-      class="card"
-      href="https://chat.whatsapp.com/JaKWukusKKQLpF3wxwDy0z?s=cl&p=i&iam=2"
-      target="_blank"
-      rel="noopener noreferrer"
-    >
-      <img src="logo.jpg" alt="Logo original O DOG ACHOU">
+      // Atualiza Grupo Principal
+      if (DADOS_SITE.grupoPrincipal) {
+        const g = DADOS_SITE.grupoPrincipal;
+        document.getElementById("link-grupo").href = g.link;
+        document.getElementById("titulo-grupo").textContent = g.titulo;
+        document.getElementById("sub-grupo").textContent = g.subtitulo;
+      }
 
-      <div class="card-texto">
-        <h2>ENTRE NO GRUPO DO DOG</h2>
-        <p>Cupons e ofertas todos os dias!</p>
-      </div>
+      // Atualiza Grupo Feminino
+      if (DADOS_SITE.grupoFeminino) {
+        const f = DADOS_SITE.grupoFeminino;
+        document.getElementById("link-fem").href = f.link;
+        document.getElementById("img-fem").src = f.imagem;
+        document.getElementById("titulo-fem").textContent = f.titulo;
+        document.getElementById("sub-fem").textContent = f.subtitulo;
+      }
 
-      <span class="seta">➜</span>
-    </a>
-
-    <p class="aviso">OS PREÇOS E CUPONS PODEM SOFRER ALTERAÇÕES</p>
-
-    <!-- 2 - GRUPO FEMININO -->
-    <a
-      class="card feminino"
-      href="https://chat.whatsapp.com/CR7AfxgluDg8rpZAFrWRdA?s=cl&p=i&iam=2"
-      target="_blank"
-      rel="noopener noreferrer"
-    >
-      <img src="IMG_2606.jpeg" alt="Logo do grupo feminino O DOG ACHOU">
-
-      <div class="card-texto">
-        <h2>GRUPO FEMININO DO DOG 🎀</h2>
-        <p>Looks, beleza, casa e achadinhos!</p>
-      </div>
-
-      <span class="seta">➜</span>
-    </a>
-
-    <p class="aviso">OS PREÇOS E CUPONS PODEM SOFRER ALTERAÇÕES</p>
-
-    <!-- 3 - COMPRESSOR -->
-    <a
-      class="card oferta"
-      href="https://meli.la/2RyrXRE"
-      target="_blank"
-      rel="noopener noreferrer"
-    >
-      <div class="oferta-icone">🚗</div>
-
-      <div class="card-texto">
-        <h2>PROMO DO DIA – COMPRESSOR DE PNEU</h2>
-        <p>CLIQUE AQUI PARA CONFERIR A OFERTA!</p>
-      </div>
-
-      <span class="seta">➜</span>
-    </a>
-
-    <p class="aviso">OS PREÇOS E CUPONS PODEM SOFRER ALTERAÇÕES</p>
-
-    <!-- 4 - POLTRONA -->
-    <a
-      class="card oferta"
-      href="https://meli.la/2UGAFkh"
-      target="_blank"
-      rel="noopener noreferrer"
-    >
-      <div class="oferta-icone">🛋️</div>
-
-      <div class="card-texto">
-        <h2>PROMO DO DIA – POLTRONA</h2>
-        <p>CLIQUE AQUI PARA CONFERIR A OFERTA!</p>
-      </div>
-
-      <span class="seta">➜</span>
-    </a>
-
-    <p class="aviso">OS PREÇOS E CUPONS PODEM SOFRER ALTERAÇÕES</p>
-
-  </main>
-
-  <!-- RODAPÉ -->
-  <footer>
-    <h3>🐶 O DOG ACHOU!</h3>
-    <p>Entre em nossos grupos. O Dog acha e você economiza!</p>
-  </footer>
+      // Renderiza as ofertas dinamicamente a partir do dados.js
+      if (Array.isArray(DADOS_SITE.ofertas)) {
+        const containerOfertas = document.getElementById("lista-ofertas");
+        containerOfertas.innerHTML = DADOS_SITE.ofertas.map(item => `
+          <a class="card card-promo ${item.estilo || 'amarelo'}" href="${item.link}" target="_blank" rel="noopener noreferrer">
+            <h2>${item.icone ? item.icone + ' ' : ''}${item.titulo}</h2>
+            <p>${item.subtitulo}</p>
+          </a>
+        `).join("");
+      }
+    }
+  </script>
 
 </body>
 </html>
