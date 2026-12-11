@@ -4,7 +4,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>O DOG ACHOU | Promoções e Ofertas</title>
+
+  <title>O DOG ACHOU | Cupons e Ofertas</title>
 
   <style>
     * {
@@ -14,23 +15,22 @@
     }
 
     body {
-      background: #0b0b0b;
+      background: #101010;
       color: #fff;
       font-family: Arial, Helvetica, sans-serif;
-      text-align: center;
     }
 
-    .capa {
+    /* CABEÇALHO */
+    .cabecalho {
       width: 100%;
-      max-width: 850px;
-      margin: 0 auto;
-      padding: 15px;
+      background: #000;
+      overflow: hidden;
     }
 
-    .capa img {
+    .cabecalho img {
       width: 100%;
+      height: auto;
       display: block;
-      border-radius: 10px;
     }
 
     /* FAIXA ANIMADA */
@@ -41,8 +41,8 @@
       color: #ffcc00;
       padding: 13px 0;
       white-space: nowrap;
-      font-weight: 900;
       font-size: 17px;
+      font-weight: 900;
       border-top: 2px solid #ffcc00;
       border-bottom: 2px solid #ffcc00;
     }
@@ -50,7 +50,7 @@
     .faixa-msg-trilho {
       display: flex;
       width: max-content;
-      animation: passar-faixa 14s linear infinite;
+      animation: passar-faixa 18s linear infinite;
     }
 
     .faixa-msg-trilho span {
@@ -66,125 +66,260 @@
       }
     }
 
-    /* ÁREA DOS BOTÕES */
+    /* CONTEÚDO */
     .conteudo {
-      max-width: 700px;
+      width: 100%;
+      max-width: 650px;
       margin: 30px auto;
-      padding: 0 18px;
+      padding: 0 16px;
     }
 
     .titulo {
+      text-align: center;
       color: #ffcc00;
       font-size: 23px;
       font-weight: 900;
-      margin-bottom: 22px;
+      margin-bottom: 24px;
     }
 
+    /* RETÂNGULOS */
     .card {
-      display: block;
-      text-decoration: none;
-      color: #111;
+      width: 100%;
+      min-height: 115px;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      padding: 15px;
+      margin-bottom: 8px;
+      border-radius: 14px;
       background: #ffcc00;
-      padding: 21px 15px;
-      margin-bottom: 16px;
-      border-radius: 13px;
-      font-size: 18px;
-      font-weight: 900;
+      color: #111;
+      text-decoration: none;
       border: 2px solid #ffcc00;
-      transition: 0.2s;
+      transition: transform .2s, background .2s;
     }
 
     .card:hover {
-      background: #fff;
-      transform: scale(1.02);
+      transform: scale(1.015);
+      background: #ffe477;
     }
 
-    .card.feminino {
-      background: #ff1684;
-      border-color: #ff1684;
+    .card img {
+      width: 88px;
+      height: 88px;
+      object-fit: contain;
+      flex-shrink: 0;
+      border-radius: 10px;
+      background: #fff;
+      padding: 4px;
+    }
+
+    .card-texto {
+      flex: 1;
+      text-align: left;
+    }
+
+    .card-texto h2 {
+      font-size: 18px;
+      font-weight: 900;
+      line-height: 1.25;
+    }
+
+    .card-texto p {
+      font-size: 13px;
+      font-weight: 700;
+      margin-top: 7px;
+    }
+
+    .seta {
+      font-size: 25px;
+      font-weight: 900;
+      flex-shrink: 0;
+    }
+
+    /* GRUPO FEMININO */
+    .feminino {
+      background: #ed3989;
+      border-color: #ed3989;
       color: #fff;
     }
 
-    .card.feminino:hover {
-      background: #fff;
-      color: #ff1684;
+    .feminino:hover {
+      background: #ff69a9;
     }
 
-    .card small {
-      display: block;
-      font-size: 13px;
-      margin-top: 7px;
-      font-weight: 700;
+    /* OFERTAS */
+    .oferta {
+      min-height: 95px;
     }
 
-    footer {
-      padding: 25px 15px 35px;
+    .oferta-icone {
+      width: 75px;
+      height: 75px;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 42px;
+      background: #111;
+      border-radius: 12px;
+    }
+
+    /* AVISO */
+    .aviso {
+      text-align: center;
       color: #ffcc00;
-      font-weight: bold;
-      line-height: 1.6;
+      font-size: 11px;
+      font-weight: 900;
+      letter-spacing: .3px;
+      margin: 0 0 20px;
+      padding: 5px;
+    }
+
+    /* RODAPÉ */
+    footer {
+      text-align: center;
+      padding: 25px 15px 35px;
+      background: #000;
+      border-top: 2px solid #ffcc00;
+    }
+
+    footer h3 {
+      color: #ffcc00;
+      font-size: 19px;
+      font-weight: 900;
     }
 
     footer p {
       color: #fff;
       font-size: 13px;
-      margin-top: 8px;
+      margin-top: 9px;
+    }
+
+    @media (max-width: 380px) {
+      .card img {
+        width: 72px;
+        height: 72px;
+      }
+
+      .card-texto h2 {
+        font-size: 15px;
+      }
+
+      .card-texto p {
+        font-size: 12px;
+      }
+
+      .oferta-icone {
+        width: 65px;
+        height: 65px;
+        font-size: 34px;
+      }
     }
   </style>
 </head>
 
 <body>
 
-  <!-- LOGO PRINCIPAL -->
-  <div class="capa">
-    <img src="assets/logo.jpg" alt="O DOG ACHOU">
-  </div>
+  <!-- CAPA DO SITE -->
+  <header class="cabecalho">
+    <img src="image.jpeg" alt="O DOG ACHOU - Capa">
+  </header>
 
   <!-- FAIXA ANIMADA -->
   <div class="faixa-msg">
     <div class="faixa-msg-trilho">
-      <span>🐶 PROMOÇÕES • CUPONS • OFERTAS • PREÇO BAIXO • ACHADOS 🛒</span>
-      <span>🐶 PROMOÇÕES • CUPONS • OFERTAS • PREÇO BAIXO • ACHADOS 🛒</span>
+      <span>🐶 PROMOÇÕES • CUPONS • OFERTAS • PREÇO BAIXO • ACHADINHOS 🛒</span>
+      <span>🐶 PROMOÇÕES • CUPONS • OFERTAS • PREÇO BAIXO • ACHADINHOS 🛒</span>
     </div>
   </div>
 
-  <!-- LINKS -->
   <main class="conteudo">
 
-    <h1 class="titulo">ESCOLHA SEU GRUPO OU OFERTA 👇</h1>
+    <h1 class="titulo">ESCOLHA SEU DESTINO E ECONOMIZE! 👇</h1>
 
-    <a class="card"
-       href="https://chat.whatsapp.com/JaKWukusKKQLpF3wxwDy0z?s=cl&p=i&iam=2"
-       target="_blank">
-      🐶 PROMOÇÕES E CUPONS NO GRUPO
-      <small>Ofertas, descontos e achadinhos todos os dias!</small>
+    <!-- 1 - GRUPO PRINCIPAL -->
+    <a
+      class="card"
+      href="https://chat.whatsapp.com/JaKWukusKKQLpF3wxwDy0z?s=cl&p=i&iam=2"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      <img src="logo.jpg" alt="Logo original O DOG ACHOU">
+
+      <div class="card-texto">
+        <h2>ENTRE NO GRUPO DO DOG</h2>
+        <p>Cupons e ofertas todos os dias!</p>
+      </div>
+
+      <span class="seta">➜</span>
     </a>
 
-    <a class="card feminino"
-       href="https://chat.whatsapp.com/CR7AfxgluDg8rpZAFrWRdA?s=cl&p=i&iam=2"
-       target="_blank">
-      🎀 GRUPO VIP FEMININO – ACHADINHOS
-      <small>Looks, beleza, casa e muito mais para mulheres!</small>
+    <p class="aviso">OS PREÇOS E CUPONS PODEM SOFRER ALTERAÇÕES</p>
+
+    <!-- 2 - GRUPO FEMININO -->
+    <a
+      class="card feminino"
+      href="https://chat.whatsapp.com/CR7AfxgluDg8rpZAFrWRdA?s=cl&p=i&iam=2"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      <img src="IMG_2606.jpeg" alt="Logo do grupo feminino O DOG ACHOU">
+
+      <div class="card-texto">
+        <h2>GRUPO FEMININO DO DOG 🎀</h2>
+        <p>Looks, beleza, casa e achadinhos!</p>
+      </div>
+
+      <span class="seta">➜</span>
     </a>
 
-    <a class="card"
-       href="COLOQUE_AQUI_O_LINK_DA_POLTRONA"
-       target="_blank">
-      🛋️ PROMOS DO DIA – POLTRONA
-      <small>Confira a oferta!</small>
+    <p class="aviso">OS PREÇOS E CUPONS PODEM SOFRER ALTERAÇÕES</p>
+
+    <!-- 3 - COMPRESSOR -->
+    <a
+      class="card oferta"
+      href="https://meli.la/2RyrXRE"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      <div class="oferta-icone">🚗</div>
+
+      <div class="card-texto">
+        <h2>PROMO DO DIA – COMPRESSOR DE PNEU</h2>
+        <p>CLIQUE AQUI PARA CONFERIR A OFERTA!</p>
+      </div>
+
+      <span class="seta">➜</span>
     </a>
 
-    <a class="card"
-       href="COLOQUE_AQUI_O_LINK_DO_COMPRESSOR"
-       target="_blank">
-      🚗 PROMOS DO DIA – COMPRESSOR DE PNEU
-      <small>Confira a oferta!</small>
+    <p class="aviso">OS PREÇOS E CUPONS PODEM SOFRER ALTERAÇÕES</p>
+
+    <!-- 4 - POLTRONA -->
+    <a
+      class="card oferta"
+      href="https://meli.la/2UGAFkh"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      <div class="oferta-icone">🛋️</div>
+
+      <div class="card-texto">
+        <h2>PROMO DO DIA – POLTRONA</h2>
+        <p>CLIQUE AQUI PARA CONFERIR A OFERTA!</p>
+      </div>
+
+      <span class="seta">➜</span>
     </a>
+
+    <p class="aviso">OS PREÇOS E CUPONS PODEM SOFRER ALTERAÇÕES</p>
 
   </main>
 
+  <!-- RODAPÉ -->
   <footer>
-    ENTRE EM NOSSOS GRUPOS!
-    <p>O Dog acha e você economiza! 🐶</p>
+    <h3>🐶 O DOG ACHOU!</h3>
+    <p>Entre em nossos grupos. O Dog acha e você economiza!</p>
   </footer>
 
 </body>
