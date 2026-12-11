@@ -1,21 +1,21 @@
-
 /* =====================================================
    ÁREA PARA EDITAR (não precisa mexer no resto do arquivo)
    ===================================================== */
 
-/* const DADOS_SITE = {
-  faixaTopo: "🐶 PROMOÇÕES • CUPONS • OFERTAS • ACHADINHOS • PREÇO BAIXO 🛒",
-  bannerTopo: "Image.jpeg",
+const DADOS_SITE = {
+  faixaTopo: "🐶 PROMOÇÕES • CUPONS • OFERTAS • ACHADINHOS • PREÇO BAIXO • GRUPO VIP 🛒",
+  bannerTopo: "image.jpeg",
 
   grupoPrincipal: {
-    titulo: "ENTRE NO GRUPO E APROVEITE AS PROMOÇÕES E CUPONS DE DESCONTO",
-    subtitulo: "Ofertas, descontos e achadinhos todos os dias!",
+    titulo: "ENTRE NO GRUPO DO DOG",
+    subtitulo: "Cupons, ofertas relâmpago e achadinhos todos os dias!",
+    alerta: "CLIQUE AQUI",
     link: "https://chat.whatsapp.com/JaKWukusKKQLpF3wxwDy0z?s=cl&p=i&iam=2"
   },
 
   grupoFeminino: {
-    titulo: "GRUPO VIP FEMININO – ACHADINHOS",
-    subtitulo: "Moda, beleza, casa e muito mais para mulheres!",
+    titulo: "GRUPO VIP FEMININO – ACHADINHOS 🎀",
+    subtitulo: "Looks, beleza, casa e muito mais para mulheres!",
     imagem: "IMG_2606.jpeg",
     link: "https://chat.whatsapp.com/CR7AfxgluDg8rpZAFrWRdA?s=cl&p=i&iam=2"
   },
@@ -37,6 +37,7 @@
     }
   ]
 };
+
 /* =====================================================
    FIM DA ÁREA DE EDIÇÃO
    ===================================================== */
