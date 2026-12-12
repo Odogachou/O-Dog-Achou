@@ -34,6 +34,13 @@ const DADOS_SITE = {
       subtitulo: "Confira a oferta!",
       link: "https://meli.la/2RyrXRE",
       estilo: "branco" // amarelo ou branco
+    },
+    {
+      icone: "🍟",
+      titulo: "AIR FRYER 8 EM 1 WAP BARBECUE HEAT DIGITAL 127V",
+      subtitulo: "Confira a oferta!",
+      link: "https://meli.la/2nEedn8",
+      estilo: "amarelo" // amarelo ou branco
     }
   ]
 };
