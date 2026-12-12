@@ -85,6 +85,14 @@
           </div>
           <span class="seta-card">➜</span>
         </a>
+
+        <a class="card card-oferta amarelo" href="https://meli.la/2nEedn8" target="_blank" rel="noopener noreferrer">
+          <div class="card-oferta-corpo">
+            <h2>🍟 AIR FRYER 8 EM 1 WAP BARBECUE HEAT DIGITAL 127V</h2>
+            <p>Confira a oferta!</p>
+          </div>
+          <span class="seta-card">➜</span>
+        </a>
       </div>
 
       <!-- RODAPÉ -->
@@ -117,19 +125,19 @@
       setTimeout(() => onda.remove(), 600);
     });
 
-    // Aplica dados do dados.js se disponível
-    if (typeof CONFIG_DOG !== "undefined") {
-      if (CONFIG_DOG.faixaAnimada) {
+    // Aplica os dados do DADOS_SITE
+    if (typeof DADOS_SITE !== "undefined") {
+      if (DADOS_SITE.faixaTopo) {
         document.getElementById("faixa-trilho").innerHTML =
-          `<span>${CONFIG_DOG.faixaAnimada}</span><span>${CONFIG_DOG.faixaAnimada}</span>`;
+          `<span>${DADOS_SITE.faixaTopo}</span><span>${DADOS_SITE.faixaTopo}</span>`;
       }
 
-      if (CONFIG_DOG.bannerTopo) {
-        document.getElementById("banner-topo").src = CONFIG_DOG.bannerTopo;
+      if (DADOS_SITE.bannerTopo) {
+        document.getElementById("banner-topo").src = DADOS_SITE.bannerTopo;
       }
 
-      if (CONFIG_DOG.grupoPrincipal) {
-        const g = CONFIG_DOG.grupoPrincipal;
+      if (DADOS_SITE.grupoPrincipal) {
+        const g = DADOS_SITE.grupoPrincipal;
         if (g.link) document.getElementById("link-grupo").href = g.link;
         if (g.titulo) document.getElementById("titulo-grupo").textContent = g.titulo;
         if (g.subtitulo) document.getElementById("sub-grupo").textContent = g.subtitulo;
@@ -139,26 +147,26 @@
         }
       }
 
-      if (CONFIG_DOG.grupoFeminino) {
-        const f = CONFIG_DOG.grupoFeminino;
+      if (DADOS_SITE.grupoFeminino) {
+        const f = DADOS_SITE.grupoFeminino;
         if (f.link) document.getElementById("link-fem").href = f.link;
         if (f.imagem) document.getElementById("img-fem").src = f.imagem;
         if (f.titulo) document.getElementById("titulo-fem").textContent = f.titulo;
         if (f.subtitulo) document.getElementById("sub-fem").textContent = f.subtitulo;
       }
-    }
 
-    if (typeof OFERTAS !== "undefined" && Array.isArray(OFERTAS) && OFERTAS.length > 0) {
-      const lista = document.getElementById("lista-ofertas");
-      lista.innerHTML = OFERTAS.map((item) => `
-        <a class="card card-oferta ${item.destaque === "branco" ? "branco" : "amarelo"}" href="${item.link}" target="_blank" rel="noopener noreferrer">
-          <div class="card-oferta-corpo">
-            <h2>${item.icone ? item.icone + " " : ""}${item.titulo}</h2>
-            <p>${item.subtitulo || "Confira a oferta!"}</p>
-          </div>
-          <span class="seta-card">➜</span>
-        </a>
-      `).join("");
+      if (Array.isArray(DADOS_SITE.ofertas) && DADOS_SITE.ofertas.length > 0) {
+        const lista = document.getElementById("lista-ofertas");
+        lista.innerHTML = DADOS_SITE.ofertas.map((item) => `
+          <a class="card card-oferta ${item.estilo === "branco" ? "branco" : "amarelo"}" href="${item.link}" target="_blank" rel="noopener noreferrer">
+            <div class="card-oferta-corpo">
+              <h2>${item.icone ? item.icone + " " : ""}${item.titulo}</h2>
+              <p>${item.subtitulo || "Confira a oferta!"}</p>
+            </div>
+            <span class="seta-card">➜</span>
+          </a>
+        `).join("");
+      }
     }
   </script>
 
