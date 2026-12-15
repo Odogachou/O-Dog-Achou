@@ -61,49 +61,10 @@
     if (sIg && ig.subtitulo) sIg.textContent = ig.subtitulo;
   }
 
-  // Cupons (opcional)
-  var secaoCupons = document.getElementById("secao-cupons");
-  var listaCupons = document.getElementById("lista-cupons");
-  if (secaoCupons && listaCupons && Array.isArray(DADOS_SITE.cupons) && DADOS_SITE.cupons.length > 0) {
-    secaoCupons.hidden = false;
-    listaCupons.innerHTML = DADOS_SITE.cupons.map(function (c) {
-      var cod = esc(c.codigo || "");
-      var linkSeg = safeUrl(c.link);
-      return (
-        '<div class="cupom-item">' +
-          '<div class="cupom-topo">' +
-            '<strong>' + esc(c.titulo || "Cupom") + '</strong>' +
-            (c.loja ? '<span class="cupom-loja">' + esc(c.loja) + '</span>' : '') +
-          '</div>' +
-          (c.regra ? '<p class="cupom-regra">' + esc(c.regra) + '</p>' : '') +
-          '<div class="cupom-acoes">' +
-            '<code class="cupom-codigo">' + cod + '</code>' +
-            '<button type="button" class="btn-copiar" data-codigo="' + cod + '">Copiar</button>' +
-          '</div>' +
-          (linkSeg !== "#" ? '<a class="cupom-link" href="' + esc(linkSeg) + '" target="_blank" rel="noopener noreferrer">Ir para a loja ➔</a>' : '') +
-        '</div>'
-      );
-    }).join("");
-
-    listaCupons.addEventListener("click", function (e) {
-      var btn = e.target.closest(".btn-copiar");
-      if (!btn) return;
-      var codigo = btn.getAttribute("data-codigo") || "";
-      function feedback() {
-        var orig = btn.textContent;
-        btn.textContent = "Copiado!";
-        btn.classList.add("copiado");
-        setTimeout(function () {
-          btn.textContent = orig;
-          btn.classList.remove("copiado");
-        }, 1800);
-      }
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(codigo).then(feedback, feedback);
-      } else {
-        feedback();
-      }
-    });
+  // Título da seção de ofertas
+  var tituloOfertas = document.getElementById("titulo-secao-ofertas");
+  if (tituloOfertas && DADOS_SITE.tituloOfertas) {
+    tituloOfertas.textContent = DADOS_SITE.tituloOfertas;
   }
 
   // Ofertas
