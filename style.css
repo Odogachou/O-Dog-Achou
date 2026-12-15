@@ -347,6 +347,99 @@ body {
   transform: translateX(4px);
 }
 
+/* SEÇÃO DE CUPONS (OPCIONAL) */
+.secao-cupons {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.titulo-secao {
+  font-size: 14px;
+  font-weight: 900;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--amarelo);
+}
+
+.lista-cupons {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.cupom-item {
+  background: var(--surface);
+  border: 1px solid rgba(255, 196, 0, 0.25);
+  border-radius: 16px;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.cupom-topo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+}
+
+.cupom-loja {
+  font-size: 11px;
+  font-weight: 800;
+  padding: 3px 8px;
+  border-radius: 999px;
+  background: rgba(255, 196, 0, 0.16);
+  color: var(--amarelo);
+}
+
+.cupom-regra {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.cupom-acoes {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.cupom-codigo {
+  background: #000;
+  color: var(--amarelo);
+  padding: 6px 12px;
+  border-radius: 10px;
+  font-weight: 800;
+  font-size: 13px;
+  border: 1px dashed rgba(255, 196, 0, 0.5);
+}
+
+.btn-copiar {
+  background: var(--amarelo);
+  color: var(--texto-escuro);
+  border: none;
+  border-radius: 10px;
+  padding: 7px 14px;
+  font-weight: 900;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.btn-copiar.copiado {
+  background: #22c55e;
+  color: #fff;
+}
+
+.cupom-link {
+  font-size: 12px;
+  font-weight: 800;
+  color: var(--amarelo-claro);
+  text-decoration: none;
+}
+
 /* CARDS DE OFERTAS */
 .card-oferta {
   display: flex;
@@ -372,6 +465,10 @@ body {
 
 .card-oferta-corpo {
   flex: 1;
+}
+
+.oferta-icone {
+  margin-right: 6px;
 }
 
 .card-oferta h2 {
