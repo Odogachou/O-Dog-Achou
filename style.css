@@ -1,13 +1,12 @@
 :root {
-  --bg-dark: #070709;
-  --surface: #111216;
-  --amarelo: #FFC400;
-  --amarelo-claro: #FFE066;
-  --rosa: #ed3989;
-  --rosa-claro: #ff69a9;
-  --branco: #ffffff;
-  --texto-escuro: #0c0c0e;
-  --alerta: #ff2a2a;
+  --amarelo: #FFD000;
+  --amarelo-hover: #e6bb00;
+  --preto: #111111;
+  --cinza-card: #1c1c1e;
+  --texto-claro: #f5f5f7;
+  --texto-muted: #a1a1aa;
+  --verde-whats: #25D366;
+  --rosa-fem: #ff4d94;
 }
 
 * {
@@ -16,374 +15,320 @@
   box-sizing: border-box;
 }
 
-html {
-  scroll-behavior: smooth;
-  background: var(--bg-dark);
-}
-
 body {
-  min-height: 100vh;
-  background:
-    radial-gradient(circle at 50% 0%, rgba(255, 196, 0, 0.14), transparent 48%),
-    var(--bg-dark);
-  color: var(--branco);
-  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
-  display: flex;
-  justify-content: center;
-  padding: 0 0 36px;
-  -webkit-tap-highlight-color: transparent;
+  background-color: var(--preto);
+  color: var(--texto-claro);
+  font-family: 'Inter', sans-serif;
+  line-height: 1.5;
 }
 
-.app-shell {
-  width: 100%;
-  max-width: 540px;
-  background: rgba(12, 13, 16, 0.92);
-  border-inline: 1px solid rgba(255, 196, 0, 0.16);
-  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.85);
-  overflow: hidden;
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 16px;
 }
 
-/* FAIXA ANIMADA NO TOPO */
-.faixa-topo {
-  width: 100%;
-  overflow: hidden;
-  background: #000;
-  color: var(--amarelo);
-  border-bottom: 1px solid rgba(255, 196, 0, 0.35);
-  padding: 11px 0;
-  white-space: nowrap;
-  font-size: 13px;
-  font-weight: 900;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-}
-
-.faixa-trilho {
-  display: inline-flex;
-  width: max-content;
-  animation: rolarFaixa 16s linear infinite;
-}
-
-.faixa-trilho:hover {
-  animation-play-state: paused;
-}
-
-.faixa-trilho span {
-  padding-right: 36px;
-}
-
-@keyframes rolarFaixa {
-  from { transform: translateX(0); }
-  to { transform: translateX(-50%); }
-}
-
-/* CABEÇALHO COM O BANNER DO DOG */
-.cabecalho {
-  position: relative;
-  width: 100%;
-  background: #000;
-  line-height: 0;
-  border-bottom: 2px solid rgba(255, 196, 0, 0.45);
-}
-
-.cabecalho img {
-  width: 100%;
-  height: auto;
-  display: block;
-}
-
-.cabecalho::after {
-  content: "";
-  position: absolute;
-  inset: auto 0 0 0;
-  height: 28px;
-  background: linear-gradient(to top, rgba(12, 13, 16, 0.85), transparent);
-  pointer-events: none;
-}
-
-/* ÁREA PRINCIPAL */
-.conteudo {
-  padding: 18px 16px 8px;
-  display: flex;
-  flex-direction: column;
-  gap: 14px;
-}
-
-.lista-ofertas {
-  display: flex;
-  flex-direction: column;
-  gap: 14px;
-}
-
-/* CARDS INTERATIVOS */
-.card {
-  position: relative;
-  overflow: hidden;
-  width: 100%;
-  border-radius: 18px;
-  text-decoration: none;
-  transition: transform 0.18s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.2s ease, filter 0.2s ease;
-  cursor: pointer;
-  user-select: none;
-}
-
-.card:hover {
-  transform: translateY(-2px) scale(1.012);
-}
-
-.card:active {
-  transform: scale(0.985);
-}
-
-.card:focus-visible {
-  outline: 3px solid var(--branco);
-  outline-offset: 3px;
-}
-
-/* ONDA DE CLIQUE (RIPPLE) */
-.ripple-onda {
-  position: absolute;
-  border-radius: 50%;
-  transform: scale(0);
-  animation: ondaClique 0.55s ease-out forwards;
-  background: rgba(255, 255, 255, 0.45);
-  pointer-events: none;
-}
-
-@keyframes ondaClique {
-  to {
-    transform: scale(4);
-    opacity: 0;
-  }
-}
-
-/* CARD 1: GRUPO PRINCIPAL + LUZ DE ALERTA "CLIQUE AQUI" */
-.card-grupo {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
+/* TOPO */
+.topo {
+  background: linear-gradient(180deg, #1f1f23 0%, var(--preto) 100%);
   text-align: center;
-  padding: 20px 16px;
-  background: linear-gradient(135deg, var(--amarelo) 0%, #ffb300 100%);
-  color: var(--texto-escuro);
-  border: 1px solid rgba(255, 255, 255, 0.35);
-  box-shadow: 0 10px 28px rgba(255, 196, 0, 0.22);
+  padding: 32px 16px 24px;
+  border-bottom: 2px solid var(--amarelo);
 }
 
-.card-grupo:hover {
-  box-shadow: 0 14px 34px rgba(255, 196, 0, 0.35);
+.banner-logo {
+  max-width: 100%;
+  max-height: 220px;
+  border-radius: 16px;
+  margin-bottom: 16px;
+  box-shadow: 0 8px 24px rgba(255, 208, 0, 0.15);
 }
 
-.card-grupo h2 {
-  font-size: 17px;
+.topo h1 {
+  font-family: 'Montserrat', sans-serif;
   font-weight: 900;
-  letter-spacing: 0.02em;
-  text-transform: uppercase;
-  line-height: 1.25;
-}
-
-.card-grupo p {
-  margin-top: 6px;
-  font-size: 13px;
-  font-weight: 700;
-  opacity: 0.9;
-}
-
-/* LUZ QUE ACENDE E APAGA COM "CLIQUE AQUI" */
-.alerta-clique {
-  margin-top: 12px;
-  display: inline-flex;
-  align-items: center;
-  gap: 7px;
-  padding: 6px 14px;
-  border-radius: 999px;
-  background: #090a0d;
+  font-size: 2rem;
   color: var(--amarelo);
-  border: 1px solid rgba(255, 196, 0, 0.45);
-  font-size: 11px;
-  font-weight: 900;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  animation: acendeApagaAlerta 1.15s infinite ease-in-out;
+  letter-spacing: -0.5px;
 }
 
-.luz-led {
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background: var(--alerta);
-  box-shadow: 0 0 10px var(--alerta);
-  animation: acendeApagaLed 1.15s infinite ease-in-out;
+.slogan {
+  color: var(--texto-muted);
+  font-size: 0.95rem;
+  margin-top: 6px;
 }
 
-@keyframes acendeApagaAlerta {
-  0%, 100% {
-    opacity: 1;
-    transform: scale(1);
-    box-shadow: 0 0 14px rgba(255, 42, 42, 0.65);
-  }
-  50% {
-    opacity: 0.28;
-    transform: scale(0.96);
-    box-shadow: 0 0 0 rgba(255, 42, 42, 0);
-  }
-}
-
-@keyframes acendeApagaLed {
-  0%, 100% {
-    opacity: 1;
-    background: var(--alerta);
-    box-shadow: 0 0 10px var(--alerta);
-  }
-  50% {
-    opacity: 0.2;
-    background: #5c0c0c;
-    box-shadow: none;
-  }
-}
-
-/* CARD 2: GRUPO VIP FEMININO */
-.card-feminino {
+/* BOTÕES DE AÇÃO (WHATSAPP + INSTAGRAM) */
+.acoes-principais {
   display: flex;
-  align-items: center;
+  flex-direction: column;
   gap: 14px;
-  padding: 14px 16px;
-  background: linear-gradient(135deg, var(--rosa) 0%, #c8236d 100%);
-  color: var(--branco);
-  border: 1px solid rgba(255, 255, 255, 0.22);
-  box-shadow: 0 10px 26px rgba(237, 57, 137, 0.22);
+  margin: 24px 0 36px;
 }
 
-.card-feminino:hover {
-  box-shadow: 0 14px 32px rgba(237, 57, 137, 0.34);
-}
-
-.card-feminino img {
-  width: 78px;
-  height: 78px;
-  border-radius: 14px;
-  object-fit: cover;
-  background: var(--branco);
-  flex-shrink: 0;
-  border: 2px solid rgba(255, 255, 255, 0.45);
-}
-
-.card-feminino-texto {
-  flex: 1;
-  text-align: left;
-}
-
-.card-feminino-texto h2 {
-  font-size: 16px;
-  font-weight: 900;
-  line-height: 1.25;
-  text-transform: uppercase;
-}
-
-.card-feminino-texto p {
-  margin-top: 5px;
-  font-size: 13px;
-  font-weight: 600;
-  line-height: 1.3;
-  color: rgba(255, 255, 255, 0.94);
-}
-
-.seta-card {
-  font-size: 20px;
-  font-weight: 900;
-  flex-shrink: 0;
-  transition: transform 0.2s ease;
-}
-
-.card:hover .seta-card {
-  transform: translateX(4px);
-}
-
-/* CARDS DE OFERTAS */
-.card-oferta {
+.card-cta {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 12px;
-  padding: 18px 16px;
-  text-align: center;
+  padding: 18px 22px;
+  border-radius: 14px;
+  text-decoration: none;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
-.card-oferta.amarelo {
-  background: linear-gradient(135deg, var(--amarelo) 0%, #ffb700 100%);
-  color: var(--texto-escuro);
-  border: 1px solid rgba(255, 255, 255, 0.3);
+.card-cta:hover {
+  transform: translateY(-2px);
 }
 
-.card-oferta.branco {
-  background: var(--branco);
-  color: var(--texto-escuro);
-  border: 2px solid var(--amarelo);
-  box-shadow: 0 8px 24px rgba(255, 196, 0, 0.14);
+.cta-info h2 {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 800;
+  font-size: 1.15rem;
+  margin: 4px 0 2px;
 }
 
-.card-oferta-corpo {
-  flex: 1;
+.cta-info p {
+  font-size: 0.85rem;
+  opacity: 0.9;
 }
 
-.card-oferta h2 {
-  font-size: 16px;
-  font-weight: 900;
-  line-height: 1.25;
+.seta {
+  font-size: 1.4rem;
+  font-weight: bold;
+}
+
+/* Estilo Grupo Geral */
+.cta-whatsapp {
+  background-color: var(--amarelo);
+  color: var(--preto);
+  box-shadow: 0 6px 20px rgba(255, 208, 0, 0.25);
+}
+
+.badge-piscante {
+  display: inline-block;
+  background-color: var(--preto);
+  color: var(--amarelo);
+  font-size: 0.7rem;
+  font-weight: 800;
+  padding: 3px 8px;
+  border-radius: 6px;
+  animation: piscar 1.2s infinite;
+}
+
+@keyframes piscar {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.45; transform: scale(0.96); }
+}
+
+/* Estilo Grupo Feminino */
+.cta-fem {
+  background-color: var(--cinza-card);
+  color: var(--texto-claro);
+  border: 1.5px solid var(--rosa-fem);
+}
+
+.badge-fem {
+  display: inline-block;
+  background-color: var(--rosa-fem);
+  color: #fff;
+  font-size: 0.7rem;
+  font-weight: 800;
+  padding: 3px 8px;
+  border-radius: 6px;
+}
+
+/* Estilo Botão Instagram */
+.cta-insta {
+  background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+  color: #ffffff;
+  box-shadow: 0 6px 20px rgba(220, 39, 67, 0.3);
+}
+
+.badge-insta {
+  display: inline-block;
+  background-color: rgba(0, 0, 0, 0.35);
+  color: #ffffff;
+  font-size: 0.7rem;
+  font-weight: 800;
+  padding: 3px 8px;
+  border-radius: 6px;
+  letter-spacing: 0.5px;
+}
+
+/* SEÇÕES */
+.secao {
+  margin-bottom: 40px;
+}
+
+.titulo-secao {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 800;
+  font-size: 1.25rem;
+  color: var(--amarelo);
+  margin-bottom: 16px;
+  border-left: 4px solid var(--amarelo);
+  padding-left: 10px;
+}
+
+/* CUPONS */
+.grid-cupons {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 14px;
+}
+
+.card-cupom {
+  background-color: var(--cinza-card);
+  border: 1px dashed var(--amarelo);
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.loja-tag {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--amarelo);
   text-transform: uppercase;
 }
 
-.card-oferta p {
-  margin-top: 5px;
-  font-size: 13px;
+.cupom-desc {
+  font-size: 0.88rem;
+  margin: 6px 0 12px;
+  color: var(--texto-claro);
+}
+
+.cupom-box {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--preto);
+  padding: 8px 12px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.cupom-box strong {
+  color: var(--amarelo);
+  letter-spacing: 1px;
+}
+
+.cupom-box button {
+  background-color: var(--amarelo);
+  color: var(--preto);
+  border: none;
+  padding: 5px 10px;
+  border-radius: 6px;
   font-weight: 700;
+  font-size: 0.75rem;
+  cursor: pointer;
+}
+
+.link-cupom {
+  color: var(--texto-muted);
+  font-size: 0.8rem;
+  text-decoration: none;
+}
+
+.link-cupom:hover {
+  color: var(--amarelo);
+}
+
+/* OFERTAS */
+.grid-ofertas {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.card-oferta {
+  background-color: var(--cinza-card);
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  border: 1px solid #2c2c30;
+}
+
+.tag-loja {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background-color: rgba(17, 17, 17, 0.85);
+  color: var(--amarelo);
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 4px 8px;
+  border-radius: 6px;
+}
+
+.card-oferta img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  background-color: #fff;
+}
+
+.oferta-corpo {
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.oferta-corpo h3 {
+  font-size: 0.92rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.preco-antigo {
+  font-size: 0.8rem;
+  color: var(--texto-muted);
+  text-decoration: line-through;
+}
+
+.preco-atual {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1.3rem;
+  font-weight: 800;
+  color: var(--verde-whats);
+  margin-bottom: 12px;
+}
+
+.btn-pegar {
+  margin-top: auto;
+  display: block;
+  text-align: center;
+  background-color: var(--amarelo);
+  color: var(--preto);
+  font-weight: 800;
+  font-size: 0.85rem;
+  padding: 10px;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: background 0.2s;
+}
+
+.btn-pegar:hover {
+  background-color: var(--amarelo-hover);
 }
 
 /* RODAPÉ */
 .rodape {
-  margin-top: 18px;
-  padding: 24px 16px 12px;
   text-align: center;
-  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 24px 16px;
+  border-top: 1px solid #27272a;
+  color: var(--texto-muted);
+  font-size: 0.82rem;
 }
 
-.rodape h3 {
-  color: var(--amarelo);
-  font-size: 15px;
-  font-weight: 900;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-}
-
-.rodape p {
+.aviso-afiliado {
+  font-size: 0.72rem;
   margin-top: 6px;
-  font-size: 13px;
-  font-weight: 700;
-  color: rgba(255, 255, 255, 0.85);
-}
-
-@media (max-width: 400px) {
-  .faixa-topo {
-    font-size: 12px;
-  }
-
-  .card-feminino img {
-    width: 68px;
-    height: 68px;
-  }
-
-  .card-grupo h2,
-  .card-feminino-texto h2,
-  .card-oferta h2 {
-    font-size: 15px;
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .faixa-trilho,
-  .alerta-clique,
-  .luz-led,
-  .ripple-onda {
-    animation: none;
-  }
+  opacity: 0.7;
 }
