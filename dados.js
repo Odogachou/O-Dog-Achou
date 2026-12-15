@@ -47,7 +47,10 @@ const DADOS_SITE = {
       link: "https://meli.la/2nEedn8",
       estilo: "amarelo"
     }
-  ]
+  ],
+
+  // Opcional: se quiser adicionar cupons depois, é só preencher aqui
+  cupons: []
 };
 /* =====================================================
    FIM DA ÁREA DE EDIÇÃO
