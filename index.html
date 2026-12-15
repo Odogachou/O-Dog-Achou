@@ -5,137 +5,79 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>O DOG ACHOU | Promoções, Cupons e Ofertas</title>
   <link rel="stylesheet" href="style.css">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;800;900&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
+  <div class="app-shell">
 
-  <!-- TOPO / BANNER -->
-  <header class="topo">
-    <div class="container">
-      <img id="img-topo" src="Image.jpeg" alt="O Dog Achou" class="banner-logo" onerror="this.style.display='none'">
-      <h1>O DOG ACHOU 🐾</h1>
-      <p class="slogan">O Dog fareja, você economiza! As melhores ofertas da internet em tempo real.</p>
+    <!-- FAIXA ANIMADA NO TOPO -->
+    <div class="faixa-topo" aria-hidden="true">
+      <div class="faixa-trilho" id="faixa-trilho"></div>
     </div>
-  </header>
 
-  <main class="container">
+    <!-- CABEÇALHO COM O BANNER DO DOG -->
+    <header class="cabecalho">
+      <img id="img-topo" src="image.jpeg" alt="O Dog Achou" onerror="this.style.display='none'">
+    </header>
 
-    <!-- BOTÕES PRINCIPAIS (WHATSAPP + INSTAGRAM) -->
-    <section class="acoes-principais">
-      
-      <!-- Grupo VIP Geral -->
-      <a id="btn-grupo-geral" href="#" target="_blank" rel="noopener" class="card-cta cta-whatsapp">
-        <div class="cta-info">
-          <span class="badge-piscante">CLIQUE AQUI</span>
-          <h2>GRUPO VIP DE OFERTAS</h2>
-          <p>Receba promoções relâmpago e bugs no WhatsApp</p>
-        </div>
-        <span class="seta">➔</span>
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main class="conteudo">
+
+      <!-- 1. GRUPO PRINCIPAL -->
+      <a id="btn-grupo-principal" href="#" target="_blank" rel="noopener noreferrer" class="card card-grupo">
+        <h2 id="titulo-grupo-principal">ENTRE NO GRUPO DO DOG</h2>
+        <p id="subtitulo-grupo-principal">Cupons, ofertas relâmpago e achadinhos todos os dias!</p>
+        <span class="alerta-clique" id="alerta-grupo-principal">
+          <span class="luz-led" aria-hidden="true"></span>
+          <span id="texto-alerta-grupo">CLIQUE AQUI</span>
+        </span>
       </a>
 
-      <!-- Grupo Feminino -->
-      <a id="btn-grupo-fem" href="#" target="_blank" rel="noopener" class="card-cta cta-fem">
-        <div class="cta-info">
-          <span class="badge-fem">O DOG FEM 🎀</span>
-          <h2>ACHADOS FEMININOS</h2>
-          <p>Moda, beleza, casa e decoração com desconto</p>
+      <!-- 2. GRUPO FEMININO -->
+      <a id="btn-grupo-feminino" href="#" target="_blank" rel="noopener noreferrer" class="card card-feminino">
+        <img id="img-grupo-feminino" src="IMG_2606.jpeg" alt="Grupo VIP Feminino" onerror="this.style.display='none'">
+        <div class="card-feminino-texto">
+          <h2 id="titulo-grupo-feminino">GRUPO VIP FEMININO – ACHADINHOS 🎀</h2>
+          <p id="subtitulo-grupo-feminino">Looks, beleza, casa e muito mais para mulheres!</p>
         </div>
-        <span class="seta">➔</span>
+        <span class="seta-card" aria-hidden="true">➔</span>
       </a>
 
-      <!-- NOVO: SIGA O DOG NO INSTAGRAM -->
-      <a id="btn-instagram" href="https://www.instagram.com/odogachou?jplx=MWExcGJ5aDU4d3Jvaw%3D%3D&utm_source=qr" target="_blank" rel="noopener" class="card-cta cta-insta">
-        <div class="cta-info">
-          <span class="badge-insta">@ODOGACHOU</span>
-          <h2>SIGA O DOG NO INSTAGRAM</h2>
-          <p>Vídeos dos achadinhos, reviews e cupons nos Stories</p>
+      <!-- 3. INSTAGRAM -->
+      <a id="btn-instagram" href="#" target="_blank" rel="noopener noreferrer" class="card card-instagram">
+        <div class="insta-icone" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+          </svg>
         </div>
-        <span class="seta">➔</span>
+        <div class="card-instagram-texto">
+          <h2 id="titulo-instagram">SIGA O DOG NO INSTAGRAM</h2>
+          <p id="subtitulo-instagram">@odogachou • Achadinhos, vídeos e cupons nos Stories!</p>
+        </div>
+        <span class="seta-card" aria-hidden="true">➔</span>
       </a>
 
-    </section>
+      <!-- 4. CUPONS (SÓ APARECE SE TIVER ITEM EM DADOS_SITE.cupons) -->
+      <section id="secao-cupons" class="secao-cupons" hidden>
+        <h2 class="titulo-secao">🎟️ CUPONS ATIVOS</h2>
+        <div id="lista-cupons" class="lista-cupons"></div>
+      </section>
 
-    <!-- CUPONS DO DIA -->
-    <section class="secao">
-      <h2 class="titulo-secao">🎟️ CUPONS ATIVOS</h2>
-      <div id="lista-cupons" class="grid-cupons"></div>
-    </section>
+      <!-- 5. OFERTAS DO DIA -->
+      <section id="lista-ofertas" class="lista-ofertas" aria-label="Ofertas do dia"></section>
 
-    <!-- OFERTAS EM DESTAQUE -->
-    <section class="secao">
-      <h2 class="titulo-secao">🔥 OFERTAS FAREJADAS HOJE</h2>
-      <div id="lista-ofertas" class="grid-ofertas"></div>
-    </section>
+    </main>
 
-  </main>
+    <!-- RODAPÉ -->
+    <footer class="rodape">
+      <h3>O DOG ACHOU</h3>
+      <p>O Dog fareja, você economiza! #publis #anuncios</p>
+    </footer>
 
-  <!-- RODAPÉ -->
-  <footer class="rodape">
-    <div class="container">
-      <p><strong>O DOG ACHOU</strong> — Curadoria diária de descontos.</p>
-      <p class="aviso-afiliado">#publis #anuncios • Os preços e estoques podem sofrer alteração sem aviso prévio.</p>
-    </div>
-  </footer>
+  </div>
 
-  <!-- SCRIPTS -->
   <script src="dados.js"></script>
-  <script>
-    // Preenche links principais
-    document.getElementById('btn-grupo-geral').href = DADOS_SITE.linkGrupoGeral;
-    document.getElementById('btn-grupo-fem').href = DADOS_SITE.linkGrupoFeminino;
-    document.getElementById('btn-instagram').href = DADOS_SITE.linkInstagram;
-    
-    if (DADOS_SITE.imagemTopo) {
-      document.getElementById('img-topo').src = DADOS_SITE.imagemTopo;
-    }
-
-    // Renderiza Cupons
-    const containerCupons = document.getElementById('lista-cupons');
-    DADOS_SITE.cupons.forEach(cupom => {
-      containerCupons.innerHTML += `
-        <div class="card-cupom">
-          <span class="loja-tag">${cupom.loja}</span>
-          <p class="cupom-desc">${cupom.descricao}</p>
-          <div class="cupom-box">
-            <strong>${cupom.codigo}</strong>
-            <button onclick="copiarCupom('${cupom.codigo}', this)">Copiar</button>
-          </div>
-          <a href="${cupom.link}" target="_blank" rel="noopener" class="link-cupom">Usar no site ↗</a>
-        </div>
-      `;
-    });
-
-    // Renderiza Ofertas
-    const containerOfertas = document.getElementById('lista-ofertas');
-    DADOS_SITE.ofertas.forEach(oferta => {
-      containerOfertas.innerHTML += `
-        <div class="card-oferta">
-          <span class="tag-loja">${oferta.loja}</span>
-          <img src="${oferta.imagem}" alt="${oferta.titulo}">
-          <div class="oferta-corpo">
-            <h3>${oferta.titulo}</h3>
-            <span class="preco-antigo">${oferta.precoAntigo}</span>
-            <span class="preco-atual">${oferta.precoAtual}</span>
-            <a href="${oferta.link}" target="_blank" rel="noopener" class="btn-pegar">PEGAR PROMOÇÃO</a>
-          </div>
-        </div>
-      `;
-    });
-
-    // Função de copiar código
-    function copiarCupom(codigo, botao) {
-      navigator.clipboard.writeText(codigo);
-      const textoOriginal = botao.innerText;
-      botao.innerText = "Copiado!";
-      botao.style.background = "#22c55e";
-      botao.style.color = "#fff";
-      setTimeout(() => {
-        botao.innerText = textoOriginal;
-        botao.style.background = "";
-        botao.style.color = "";
-      }, 2000);
-    }
-  </script>
+  <script src="script.js"></script>
 </body>
 </html>
