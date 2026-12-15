@@ -3,172 +3,139 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>O DOG ACHOU | Cupons e Ofertas</title>
+  <title>O DOG ACHOU | Promoções, Cupons e Ofertas</title>
   <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;800;900&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
 
-  <div class="app-shell">
-
-    <!-- FAIXA ANIMADA -->
-    <div class="faixa-topo" aria-hidden="true">
-      <div class="faixa-trilho" id="faixa-trilho">
-        <span>🐶 PROMOÇÕES • CUPONS • OFERTAS • ACHADINHOS • PREÇO BAIXO • GRUPO VIP 🛒</span>
-        <span>🐶 PROMOÇÕES • CUPONS • OFERTAS • ACHADINHOS • PREÇO BAIXO • GRUPO VIP 🛒</span>
-      </div>
+  <!-- TOPO / BANNER -->
+  <header class="topo">
+    <div class="container">
+      <img id="img-topo" src="Image.jpeg" alt="O Dog Achou" class="banner-logo" onerror="this.style.display='none'">
+      <h1>O DOG ACHOU 🐾</h1>
+      <p class="slogan">O Dog fareja, você economiza! As melhores ofertas da internet em tempo real.</p>
     </div>
+  </header>
 
-    <!-- CABEÇALHO COM O BANNER DO DOG -->
-    <header class="cabecalho">
-      <img
-        id="banner-topo"
-        src="image.jpeg"
-        alt="O DOG ACHOU"
-        onerror="this.style.display='none';"
-      >
-    </header>
+  <main class="container">
 
-    <!-- CONTEÚDO PRINCIPAL -->
-    <main class="conteudo">
-
-      <!-- GRUPO PRINCIPAL COM LUZ DE ALERTA -->
-      <a
-        id="link-grupo"
-        class="card card-grupo"
-        href="https://chat.whatsapp.com/JaKWukusKKQLpF3wxwDy0z?s=cl&p=i&iam=2"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        <h2 id="titulo-grupo">ENTRE NO GRUPO DO DOG</h2>
-        <p id="sub-grupo">Cupons, ofertas relâmpago e achadinhos todos os dias!</p>
-        <span class="alerta-clique" id="alerta-grupo">
-          <span class="luz-led"></span>
-          CLIQUE AQUI
-        </span>
-      </a>
-
-      <!-- GRUPO VIP FEMININO -->
-      <a
-        id="link-fem"
-        class="card card-feminino"
-        href="https://chat.whatsapp.com/CR7AfxgluDg8rpZAFrWRdA?s=cl&p=i&iam=2"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        <img
-          id="img-fem"
-          src="IMG_2606.jpeg"
-          alt="Grupo VIP Feminino O DOG ACHOU"
-          onerror="this.style.display='none';"
-        >
-        <div class="card-feminino-texto">
-          <h2 id="titulo-fem">GRUPO VIP FEMININO – ACHADINHOS 🎀</h2>
-          <p id="sub-fem">Looks, beleza, casa e muito mais para mulheres!</p>
+    <!-- BOTÕES PRINCIPAIS (WHATSAPP + INSTAGRAM) -->
+    <section class="acoes-principais">
+      
+      <!-- Grupo VIP Geral -->
+      <a id="btn-grupo-geral" href="#" target="_blank" rel="noopener" class="card-cta cta-whatsapp">
+        <div class="cta-info">
+          <span class="badge-piscante">CLIQUE AQUI</span>
+          <h2>GRUPO VIP DE OFERTAS</h2>
+          <p>Receba promoções relâmpago e bugs no WhatsApp</p>
         </div>
-        <span class="seta-card">➜</span>
+        <span class="seta">➔</span>
       </a>
 
-      <!-- OFERTAS DO DIA -->
-      <div class="lista-ofertas" id="lista-ofertas">
-        <a class="card card-oferta amarelo" href="https://meli.la/2UGAFkh" target="_blank" rel="noopener noreferrer">
-          <div class="card-oferta-corpo">
-            <h2>🛋️ PROMOS DO DIA – POLTRONA</h2>
-            <p>Confira a oferta!</p>
-          </div>
-          <span class="seta-card">➜</span>
-        </a>
+      <!-- Grupo Feminino -->
+      <a id="btn-grupo-fem" href="#" target="_blank" rel="noopener" class="card-cta cta-fem">
+        <div class="cta-info">
+          <span class="badge-fem">O DOG FEM 🎀</span>
+          <h2>ACHADOS FEMININOS</h2>
+          <p>Moda, beleza, casa e decoração com desconto</p>
+        </div>
+        <span class="seta">➔</span>
+      </a>
 
-        <a class="card card-oferta branco" href="https://meli.la/2RyrXRE" target="_blank" rel="noopener noreferrer">
-          <div class="card-oferta-corpo">
-            <h2>🚗 PROMOS DO DIA – COMPRESSOR DE PNEU</h2>
-            <p>Confira a oferta!</p>
-          </div>
-          <span class="seta-card">➜</span>
-        </a>
+      <!-- NOVO: SIGA O DOG NO INSTAGRAM -->
+      <a id="btn-instagram" href="https://www.instagram.com/odogachou?jplx=MWExcGJ5aDU4d3Jvaw%3D%3D&utm_source=qr" target="_blank" rel="noopener" class="card-cta cta-insta">
+        <div class="cta-info">
+          <span class="badge-insta">@ODOGACHOU</span>
+          <h2>SIGA O DOG NO INSTAGRAM</h2>
+          <p>Vídeos dos achadinhos, reviews e cupons nos Stories</p>
+        </div>
+        <span class="seta">➔</span>
+      </a>
 
-        <a class="card card-oferta amarelo" href="https://meli.la/2nEedn8" target="_blank" rel="noopener noreferrer">
-          <div class="card-oferta-corpo">
-            <h2>🍟 AIR FRYER 8 EM 1 WAP BARBECUE HEAT DIGITAL 127V</h2>
-            <p>Confira a oferta!</p>
-          </div>
-          <span class="seta-card">➜</span>
-        </a>
-      </div>
+    </section>
 
-      <!-- RODAPÉ -->
-      <footer class="rodape">
-        <h3>ENTRE EM NOSSOS GRUPOS!</h3>
-        <p>O Dog acha e você economiza! 🐶</p>
-      </footer>
+    <!-- CUPONS DO DIA -->
+    <section class="secao">
+      <h2 class="titulo-secao">🎟️ CUPONS ATIVOS</h2>
+      <div id="lista-cupons" class="grid-cupons"></div>
+    </section>
 
-    </main>
+    <!-- OFERTAS EM DESTAQUE -->
+    <section class="secao">
+      <h2 class="titulo-secao">🔥 OFERTAS FAREJADAS HOJE</h2>
+      <div id="lista-ofertas" class="grid-ofertas"></div>
+    </section>
 
-  </div>
+  </main>
 
+  <!-- RODAPÉ -->
+  <footer class="rodape">
+    <div class="container">
+      <p><strong>O DOG ACHOU</strong> — Curadoria diária de descontos.</p>
+      <p class="aviso-afiliado">#publis #anuncios • Os preços e estoques podem sofrer alteração sem aviso prévio.</p>
+    </div>
+  </footer>
+
+  <!-- SCRIPTS -->
   <script src="dados.js"></script>
   <script>
-    // Efeito visual de onda ao tocar/clicar em qualquer card
-    document.addEventListener("pointerdown", (evento) => {
-      const card = evento.target.closest(".card");
-      if (!card) return;
+    // Preenche links principais
+    document.getElementById('btn-grupo-geral').href = DADOS_SITE.linkGrupoGeral;
+    document.getElementById('btn-grupo-fem').href = DADOS_SITE.linkGrupoFeminino;
+    document.getElementById('btn-instagram').href = DADOS_SITE.linkInstagram;
+    
+    if (DADOS_SITE.imagemTopo) {
+      document.getElementById('img-topo').src = DADOS_SITE.imagemTopo;
+    }
 
-      const rect = card.getBoundingClientRect();
-      const tamanho = Math.max(rect.width, rect.height);
-      const onda = document.createElement("span");
-      onda.className = "ripple-onda";
-      onda.style.width = `${tamanho}px`;
-      onda.style.height = `${tamanho}px`;
-      onda.style.left = `${evento.clientX - rect.left - tamanho / 2}px`;
-      onda.style.top = `${evento.clientY - rect.top - tamanho / 2}px`;
-
-      card.appendChild(onda);
-      setTimeout(() => onda.remove(), 600);
+    // Renderiza Cupons
+    const containerCupons = document.getElementById('lista-cupons');
+    DADOS_SITE.cupons.forEach(cupom => {
+      containerCupons.innerHTML += `
+        <div class="card-cupom">
+          <span class="loja-tag">${cupom.loja}</span>
+          <p class="cupom-desc">${cupom.descricao}</p>
+          <div class="cupom-box">
+            <strong>${cupom.codigo}</strong>
+            <button onclick="copiarCupom('${cupom.codigo}', this)">Copiar</button>
+          </div>
+          <a href="${cupom.link}" target="_blank" rel="noopener" class="link-cupom">Usar no site ↗</a>
+        </div>
+      `;
     });
 
-    // Aplica os dados do DADOS_SITE
-    if (typeof DADOS_SITE !== "undefined") {
-      if (DADOS_SITE.faixaTopo) {
-        document.getElementById("faixa-trilho").innerHTML =
-          `<span>${DADOS_SITE.faixaTopo}</span><span>${DADOS_SITE.faixaTopo}</span>`;
-      }
+    // Renderiza Ofertas
+    const containerOfertas = document.getElementById('lista-ofertas');
+    DADOS_SITE.ofertas.forEach(oferta => {
+      containerOfertas.innerHTML += `
+        <div class="card-oferta">
+          <span class="tag-loja">${oferta.loja}</span>
+          <img src="${oferta.imagem}" alt="${oferta.titulo}">
+          <div class="oferta-corpo">
+            <h3>${oferta.titulo}</h3>
+            <span class="preco-antigo">${oferta.precoAntigo}</span>
+            <span class="preco-atual">${oferta.precoAtual}</span>
+            <a href="${oferta.link}" target="_blank" rel="noopener" class="btn-pegar">PEGAR PROMOÇÃO</a>
+          </div>
+        </div>
+      `;
+    });
 
-      if (DADOS_SITE.bannerTopo) {
-        document.getElementById("banner-topo").src = DADOS_SITE.bannerTopo;
-      }
-
-      if (DADOS_SITE.grupoPrincipal) {
-        const g = DADOS_SITE.grupoPrincipal;
-        if (g.link) document.getElementById("link-grupo").href = g.link;
-        if (g.titulo) document.getElementById("titulo-grupo").textContent = g.titulo;
-        if (g.subtitulo) document.getElementById("sub-grupo").textContent = g.subtitulo;
-        if (g.alerta) {
-          document.getElementById("alerta-grupo").innerHTML =
-            `<span class="luz-led"></span>${g.alerta}`;
-        }
-      }
-
-      if (DADOS_SITE.grupoFeminino) {
-        const f = DADOS_SITE.grupoFeminino;
-        if (f.link) document.getElementById("link-fem").href = f.link;
-        if (f.imagem) document.getElementById("img-fem").src = f.imagem;
-        if (f.titulo) document.getElementById("titulo-fem").textContent = f.titulo;
-        if (f.subtitulo) document.getElementById("sub-fem").textContent = f.subtitulo;
-      }
-
-      if (Array.isArray(DADOS_SITE.ofertas) && DADOS_SITE.ofertas.length > 0) {
-        const lista = document.getElementById("lista-ofertas");
-        lista.innerHTML = DADOS_SITE.ofertas.map((item) => `
-          <a class="card card-oferta ${item.estilo === "branco" ? "branco" : "amarelo"}" href="${item.link}" target="_blank" rel="noopener noreferrer">
-            <div class="card-oferta-corpo">
-              <h2>${item.icone ? item.icone + " " : ""}${item.titulo}</h2>
-              <p>${item.subtitulo || "Confira a oferta!"}</p>
-            </div>
-            <span class="seta-card">➜</span>
-          </a>
-        `).join("");
-      }
+    // Função de copiar código
+    function copiarCupom(codigo, botao) {
+      navigator.clipboard.writeText(codigo);
+      const textoOriginal = botao.innerText;
+      botao.innerText = "Copiado!";
+      botao.style.background = "#22c55e";
+      botao.style.color = "#fff";
+      setTimeout(() => {
+        botao.innerText = textoOriginal;
+        botao.style.background = "";
+        botao.style.color = "";
+      }, 2000);
     }
   </script>
-
 </body>
 </html>
