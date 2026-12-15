@@ -2,13 +2,14 @@
    ÁREA PARA EDITAR (não precisa mexer no resto do arquivo)
    ===================================================== */
 const DADOS_SITE = {
-  faixaTopo: "🐶 PROMOÇÕES • CUPONS • OFERTAS • ACHADINHOS • PREÇO BAIXO • GRUPO VIP 🛒",
+  faixaTopo: "🐶 PROMOÇÕES • OFERTAS • ACHADINHOS • PREÇO BAIXO • GRUPO VIP 🛒",
   bannerTopo: "image.jpeg",
+  tituloOfertas: "PROMOÇÕES IMPERDÍVEIS 🔥",
 
   grupoPrincipal: {
     link: "https://chat.whatsapp.com/JaKWukusKKQLpF3wxwDy0z?s=cl&p=i&iam=2",
     titulo: "ENTRE NO GRUPO DO DOG",
-    subtitulo: "Cupons, ofertas relâmpago e achadinhos todos os dias!",
+    subtitulo: "Ofertas relâmpago e achadinhos todos os dias!",
     alerta: "CLIQUE AQUI"
   },
 
@@ -22,7 +23,7 @@ const DADOS_SITE = {
   instagram: {
     link: "https://www.instagram.com/odogachou?jplx=MWExcGJ5aDU4d3Jvaw%3D%3D&utm_source=qr",
     titulo: "SIGA O DOG NO INSTAGRAM",
-    subtitulo: "@odogachou • Achadinhos, vídeos e cupons nos Stories!"
+    subtitulo: "@odogachou • Achadinhos e vídeos nos Stories!"
   },
 
   ofertas: [
@@ -47,10 +48,7 @@ const DADOS_SITE = {
       link: "https://meli.la/2nEedn8",
       estilo: "amarelo"
     }
-  ],
-
-  // Opcional: se quiser adicionar cupons depois, é só preencher aqui
-  cupons: []
+  ]
 };
 /* =====================================================
    FIM DA ÁREA DE EDIÇÃO
