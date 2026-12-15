@@ -1,46 +1,56 @@
 /* =====================================================
    ÁREA PARA EDITAR (não precisa mexer no resto do arquivo)
    ===================================================== */
-
 const DADOS_SITE = {
-  faixaTopo: "🐶 PROMOÇÕES • CUPONS • OFERTAS • ACHADINHOS • PREÇO BAIXO • GRUPO VIP 🛒",
-  bannerTopo: "image.jpeg",
+  // Links Principais
+  linkGrupoGeral: "https://chat.whatsapp.com/SEU_LINK_AQUI",
+  linkGrupoFeminino: "https://chat.whatsapp.com/SEU_LINK_FEM_AQUI",
+  linkInstagram: "https://www.instagram.com/odogachou?jplx=MWExcGJ5aDU4d3Jvaw%3D%3D&utm_source=qr",
+  
+  // Banner / Logo (use o nome exato do arquivo que está na sua pasta)
+  imagemTopo: "Image.jpeg",
 
-  grupoPrincipal: {
-    titulo: "ENTRE NO GRUPO DO DOG",
-    subtitulo: "Cupons, ofertas relâmpago e achadinhos todos os dias!",
-    alerta: "CLIQUE AQUI",
-    link: "https://chat.whatsapp.com/JaKWukusKKQLpF3wxwDy0z?s=cl&p=i&iam=2"
-  },
+  // Cupons Ativos
+  cupons: [
+    {
+      loja: "Mercado Livre",
+      codigo: "DOG10",
+      descricao: "10% OFF em produtos selecionados acima de R$ 99",
+      link: "https://mercadolivre.com"
+    },
+    {
+      loja: "Shopee",
+      codigo: "ACHADODODOG",
+      descricao: "R$ 20 OFF em compras acima de R$ 120 na loja oficial",
+      link: "https://shopee.com.br"
+    }
+  ],
 
-  grupoFeminino: {
-    titulo: "GRUPO VIP FEMININO – ACHADINHOS 🎀",
-    subtitulo: "Looks, beleza, casa e muito mais para mulheres!",
-    imagem: "IMG_2606.jpeg",
-    link: "https://chat.whatsapp.com/CR7AfxgluDg8rpZAFrWRdA?s=cl&p=i&iam=2"
-  },
-
+  // Ofertas do Dia
   ofertas: [
     {
-      icone: "🛋️",
-      titulo: "PROMOS DO DIA – POLTRONA",
-      subtitulo: "Confira a oferta!",
-      link: "https://meli.la/2UGAFkh",
-      estilo: "amarelo" // amarelo ou branco
+      titulo: "Fritadeira Elétrica Air Fryer 8 em 1 Wap Barbecue Heat Digital 127V",
+      precoAntigo: "R$ 899,90",
+      precoAtual: "R$ 549,00",
+      loja: "Mercado Livre",
+      imagem: "https://via.placeholder.com/300x300.png?text=Air+Fryer+Wap",
+      link: "https://meli.la/2nEedn8"
     },
     {
-      icone: "🚗",
-      titulo: "PROMOS DO DIA – COMPRESSOR DE PNEU",
-      subtitulo: "Confira a oferta!",
-      link: "https://meli.la/2RyrXRE",
-      estilo: "branco" // amarelo ou branco
+      titulo: "Poltrona Decorativa Moderna",
+      precoAntigo: "R$ 450,00",
+      precoAtual: "R$ 289,90",
+      loja: "Mercado Livre",
+      imagem: "https://via.placeholder.com/300x300.png?text=Poltrona",
+      link: "https://meli.la/2UGAFkh"
     },
     {
-      icone: "🍟",
-      titulo: "AIR FRYER 8 EM 1 WAP BARBECUE HEAT DIGITAL 127V",
-      subtitulo: "Confira a oferta!",
-      link: "https://meli.la/2nEedn8",
-      estilo: "amarelo" // amarelo ou branco
+      titulo: "Compressor de Ar Portátil Digital",
+      precoAntigo: "R$ 189,00",
+      precoAtual: "R$ 119,90",
+      loja: "Mercado Livre",
+      imagem: "https://via.placeholder.com/300x300.png?text=Compressor",
+      link: "https://meli.la/2RyrXRE"
     }
   ]
 };
