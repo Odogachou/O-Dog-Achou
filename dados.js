@@ -47,6 +47,13 @@ const DADOS_SITE = {
       subtitulo: "Por 140 reais",
       link: "https://meli.la/1WcgTsR",
       estilo: "branco"
+    },
+    {
+      icone: "❄️",
+      titulo: "AR CONDICIONADO SPLIT ELECTROLUX MAXCOMFORT INVERTER 9000 FRIO BRANCO",
+      subtitulo: "Ar condicionado Electrolux por até 18x de 139",
+      link: "https://meli.la/1QRRtaa",
+      estilo: "amarelo"
     }
   ]
 };
