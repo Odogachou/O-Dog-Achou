@@ -13,13 +13,6 @@ const DADOS_SITE = {
     alerta: "CLIQUE AQUI"
   },
 
-  grupoFeminino: {
-    link: "https://chat.whatsapp.com/CR7AfxgluDg8rpZAFrWRdA?s=cl&p=i&iam=2",
-    imagem: "IMG_2606.jpeg",
-    titulo: "GRUPO VIP FEMININO – ACHADINHOS 🎀",
-    subtitulo: "Looks, beleza, casa e muito mais para mulheres!"
-  },
-
   instagram: {
     link: "https://www.instagram.com/odogachou?jplx=MWExcGJ5aDU4d3Jvaw%3D%3D&utm_source=qr",
     titulo: "SIGA O DOG NO INSTAGRAM",
@@ -28,28 +21,19 @@ const DADOS_SITE = {
 
   ofertas: [
     {
-      icone: "🛋️",
-      titulo: "PROMOS DO DIA – POLTRONA",
-      subtitulo: "Confira a oferta!",
-      link: "https://meli.la/2UGAFkh",
+      icone: "❄️",
+      titulo: "CLIMATIZADOR MONDIAL FRESH AIR CL-03 BRANCO/PRETO 127V",
+      subtitulo: "Por menos de 400 reais na Shopee",
+      link: "https://s.shopee.com.br/7pvtiPC8g0",
       estilo: "amarelo"
     },
     {
-      icone: "🚗",
-      titulo: "PROMOS DO DIA – COMPRESSOR DE PNEU",
-      subtitulo: "Confira a oferta!",
-      link: "https://meli.la/2RyrXRE",
+      icone: "🌀",
+      titulo: "VENTILADOR DE COLUNA TYF 47CM-127CM 110V/220V",
+      subtitulo: "Ventilador de coluna pela metade do preço",
+      link: "https://s.shopee.com.br/7pvtiWzcu3",
       estilo: "branco"
     },
     {
-      icone: "🍟",
-      titulo: "AIR FRYER 8 EM 1 WAP BARBECUE HEAT DIGITAL 127V",
-      subtitulo: "Confira a oferta!",
-      link: "https://meli.la/2nEedn8",
-      estilo: "amarelo"
-    }
-  ]
-};
-/* =====================================================
-   FIM DA ÁREA DE EDIÇÃO
-   ===================================================== */
+      icone: "💡",
+      titulo: "VENTILADOR DE TETO COM LUZ SILENCIOSO CONTROLE REMOTO ECONOMICA INSTALAÇÃO FÁCIL
