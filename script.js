@@ -37,19 +37,6 @@
     if (aGp && gp.alerta) aGp.textContent = gp.alerta;
   }
 
-  // Grupo feminino
-  if (DADOS_SITE.grupoFeminino) {
-    var gf = DADOS_SITE.grupoFeminino;
-    var btnGf = document.getElementById("btn-grupo-feminino");
-    if (btnGf) btnGf.href = safeUrl(gf.link);
-    var imgGf = document.getElementById("img-grupo-feminino");
-    if (imgGf && gf.imagem) imgGf.src = gf.imagem;
-    var tGf = document.getElementById("titulo-grupo-feminino");
-    if (tGf && gf.titulo) tGf.textContent = gf.titulo;
-    var sGf = document.getElementById("subtitulo-grupo-feminino");
-    if (sGf && gf.subtitulo) sGf.textContent = gf.subtitulo;
-  }
-
   // Instagram
   if (DADOS_SITE.instagram) {
     var ig = DADOS_SITE.instagram;
