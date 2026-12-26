@@ -7,6 +7,7 @@ const DADOS_SITE = {
   tituloOfertas: "PROMOÇÕES IMPERDÍVEIS 🔥",
 
   grupoPrincipal: {
+    // TROQUE AQUI PELO NOVO LINK DO GRUPO QUANDO QUISER:
     link: "https://chat.whatsapp.com/JaKWukusKKQLpF3wxwDy0z?s=cl&p=i&iam=2",
     titulo: "ENTRE NO GRUPO DO DOG",
     subtitulo: "Ofertas relâmpago e achadinhos todos os dias!",
@@ -36,4 +37,20 @@ const DADOS_SITE = {
     },
     {
       icone: "💡",
-      titulo: "VENTILADOR DE TETO COM LUZ SILENCIOSO CONTROLE REMOTO ECONOMICA INSTALAÇÃO FÁCIL
+      titulo: "VENTILADOR DE TETO COM LUZ SILENCIOSO CONTROLE REMOTO ECONOMICA INSTALAÇÃO FÁCIL LED BIVOLT E27",
+      subtitulo: "Por apenas R$60 reais",
+      link: "https://s.shopee.com.br/9V47hh4Oug",
+      estilo: "amarelo"
+    },
+    {
+      icone: "🌬️",
+      titulo: "VENTILADOR DE MESA BRITÂNIA PRIME AIR PRETO COM 6 PÁS E 3 VELOCIDADES",
+      subtitulo: "Por 140 reais",
+      link: "https://meli.la/1WcgTsR",
+      estilo: "branco"
+    }
+  ]
+};
+/* =====================================================
+   FIM DA ÁREA DE EDIÇÃO
+   ===================================================== */
