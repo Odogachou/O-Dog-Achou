@@ -7,8 +7,7 @@ const DADOS_SITE = {
   tituloOfertas: "PROMOÇÕES IMPERDÍVEIS 🔥",
 
   grupoPrincipal: {
-    // TROQUE AQUI PELO NOVO LINK DO GRUPO QUANDO QUISER:
-    link: "https://chat.whatsapp.com/JaKWukusKKQLpF3wxwDy0z?s=cl&p=i&iam=2",
+    link: "https://chat.whatsapp.com/Ht7TPKho8RY8nK09mc085u?s=cl&p=i&iam=2",
     titulo: "ENTRE NO GRUPO DO DOG",
     subtitulo: "Ofertas relâmpago e achadinhos todos os dias!",
     alerta: "CLIQUE AQUI"
